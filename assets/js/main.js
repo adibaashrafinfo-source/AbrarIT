@@ -126,6 +126,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (dotsWrap) {
       for (let i = 0; i < slides; i++) {
         const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', `Show testimonial ${i + 1} of ${slides}`);
         if (i === 0) dot.classList.add('active');
         dot.addEventListener('click', () => goTo(i));
         dotsWrap.appendChild(dot);

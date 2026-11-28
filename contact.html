@@ -186,12 +186,12 @@
         <p style="color:var(--color-ink-soft);margin-bottom:30px;">Fill out the form and we'll respond as soon as possible.</p>
         <form id="contact-form" class="form-grid">
           <div class="form-row">
-            <div class="field"><label>Full Name</label><input type="text" name="name" placeholder="Your name" required></div>
-            <div class="field"><label>Phone Number</label><input type="tel" name="phone" placeholder="+880 1XXX-XXXXXX"></div>
+            <div class="field"><label for="cf-name">Full Name</label><input id="cf-name" type="text" name="name" placeholder="Your name" required></div>
+            <div class="field"><label for="cf-phone">Phone Number</label><input id="cf-phone" type="tel" name="phone" placeholder="+880 1XXX-XXXXXX"></div>
           </div>
-          <div class="field"><label>Email Address</label><input type="email" name="email" placeholder="you@example.com" required></div>
-          <div class="field"><label>Service Interested In</label>
-            <select name="service">
+          <div class="field"><label for="cf-email">Email Address</label><input id="cf-email" type="email" name="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="cf-service">Service Interested In</label>
+            <select id="cf-service" name="service">
               <option>Graphic Design</option>
               <option>Digital Marketing</option>
               <option>Website Design</option>
@@ -203,7 +203,7 @@
               <option>Something else</option>
             </select>
           </div>
-          <div class="field"><label>Your Message</label><textarea name="message" placeholder="Tell us about your project..." required></textarea></div>
+          <div class="field"><label for="cf-message">Your Message</label><textarea id="cf-message" name="message" placeholder="Tell us about your project..." required></textarea></div>
           <div style="position:absolute; left:-9999px;" aria-hidden="true">
             <label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
           </div>
