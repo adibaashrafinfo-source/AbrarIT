@@ -50,3 +50,39 @@ Abrar IT is a local service business, not a global SaaS product — the overwhel
 - **Actual search volume and difficulty** per keyword — only available once Search Console has data, or via a paid tool (Ahrefs/SEMrush/Ubersuggest) you'd need to subscribe to.
 - **Competitor keyword gap analysis** — would need either a paid tool or you naming 2-3 specific competitor websites for me to manually review.
 - **City-specific variants** (e.g. "website design Chattogram", "digital marketing Sylhet") — only worth building once you know which cities your actual leads come from.
+
+---
+
+## Update 2026-12-08: first data-backed review
+
+**Sources:** Search Console queries (28 days to 2026-12-06) and a manual look at live Google results. No paid volume tool was available, so search volumes are still unknown and the ranking below is by realistic winnability, not volume.
+
+### What Search Console shows so far (very small sample)
+
+| Query | Impressions | Note |
+|---|---|---|
+| abrar it | 5 | Brand search, only click source besides motion graphics |
+| digital marketing agency | 5 | Broad and highly competitive |
+| ecommerce email flows | 3 | Blog post exists, average position about 30 |
+| e-commerce email flows | 2 | Same topic, spelling variant |
+| content writing services | 2 | Service page exists |
+| it agency in dhaka | 2 | Local intent, no dedicated page |
+| motion graphics service | 1 (1 click) | Service page exists |
+| graphic agency | 1 | |
+
+### Competitive read of the target SERPs
+
+- **web design company in Dhaka / Bangladesh:** results are dominated by directory listings (Clutch category pages). A single agency page is unlikely to reach page 1 soon. Realistic route: Google Business Profile (local pack) plus reviews, and long-tail pages.
+- **ecommerce website price in Bangladesh:** results mix marketplace listings (BDStall) with agency blog posts (e.g. thezoomit, serverbd). Agency blogs do rank here, so a good guide is winnable. **Blog published 2026-12-08:** `blog-ecommerce-website-cost-bangladesh.html`.
+
+### Priority list (most winnable first)
+
+1. ecommerce website price / cost in Bangladesh: done (blog), then support with internal links from web design and portfolio pages.
+2. website design cost / price in Bangladesh: covered by the web design FAQ; give it its own guide next.
+3. Long-tail local service pages: "website design price in Dhaka", "logo design price in Bangladesh", "Facebook ads agency in Dhaka".
+4. Email marketing long-tail: improve `blog-email-flows-ecommerce.html` (position about 30) with a clearer title, FAQ and internal links.
+5. "it agency in Dhaka" / "digital agency in Dhaka": needs GBP verified plus a Dhaka-focused page.
+6. Brand terms ("Abrar IT"): will grow with GBP, reviews and external profiles.
+
+### Not claimed
+No volume, difficulty or ranking promises. Re-check this list against Search Console each week.
