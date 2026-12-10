@@ -86,3 +86,32 @@ Abrar IT is a local service business, not a global SaaS product — the overwhel
 
 ### Not claimed
 No volume, difficulty or ranking promises. Re-check this list against Search Console each week.
+
+
+## Round 8 — Service landing page content and conversion audit (2026-12-10)
+
+Reviewed the current live-branch source for:
+- `digital-marketing-agency-bangladesh.html`
+- `content-writing-services-bangladesh.html`
+- `graphic-design-agency-bangladesh.html`
+
+### Findings grounded in current page copy
+- All three pages have unique title, meta description, canonical URL, and one H1.
+- Digital marketing page: approximately 594 extracted main-content words. Communicates Facebook/Instagram, Google Ads and SEO; outlines strategy, creative/campaign setup, optimization and reporting. CTA and portfolio links present.
+- Content writing page: approximately 551 words. Communicates website copy, SEO blogs, product descriptions and Bangla/English capability. CTA and portfolio links present.
+- Graphic design page: approximately 920 words. Covers logos, brand identity, social creatives, print/packaging and remote workflow for Dhaka and Bangladesh. CTA and portfolio links present.
+- All three pages currently use navigation links to the generic `services.html#...` anchors for their own service category. The page-specific navigation item should point to its dedicated landing page, while the generic Services overview remains available as a separate menu item.
+
+### Change prepared
+- Updated the current service's own navigation link on each of the three pages to point to its dedicated landing page rather than the generic services anchor.
+- No prices, client outcomes, reviews, service promises, or project metrics were invented or changed.
+- No new city landing pages or repetitive keyword paragraphs added.
+
+### Further recommendations (not implemented pending real evidence)
+- Add real campaign/creative/content examples to each page with client permission and clear attribution.
+- Replace generic claims such as “measurable sales” or “rank on Google” with specific deliverables and reporting details only after Abrar IT confirms its actual operating process.
+- Add a concise, accurate service scope / starting-price explanation only after confirming the current offer and exclusions.
+- Measure CTA clicks and WhatsApp leads before judging conversion improvements; Search Console alone does not report lead conversions.
+
+### Search Console data context
+- The supplied last-28-day export is a low-volume sample. Digital marketing has 5 impressions, content writing queries include a 3-impression phrase at average position 6.33, and graphic design phrase has 1 impression. These are directional signals only, not stable ranking or demand estimates.
