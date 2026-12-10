@@ -88,34 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   window.observeReveals();
 
-  /* ---- Animated counters ---- */
-  const counters = document.querySelectorAll('[data-count]');
-  const animateCounter = (el) => {
-    const target = parseFloat(el.getAttribute('data-count'));
-    const suffix = el.getAttribute('data-suffix') || '';
-    const duration = 1600;
-    const start = performance.now();
-    const tick = (now) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const value = Math.floor(eased * target);
-      el.textContent = value + suffix;
-      if (progress < 1) requestAnimationFrame(tick);
-      else el.textContent = target + suffix;
-    };
-    requestAnimationFrame(tick);
-  };
-  if (counters.length && 'IntersectionObserver' in window) {
-    const cio = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          cio.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.4 });
-    counters.forEach(c => cio.observe(c));
-  }
+  /* ---- Counters are rendered as stable HTML text for crawlers and no-JS users ---- */
 
   /* ---- Testimonial slider ---- */
   const track = document.querySelector('.testi-track');

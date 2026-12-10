@@ -29,5 +29,32 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/index.htm",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.jsp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/software-solution",
+      "destination": "/software-development-company-bangladesh.html",
+      "permanent": true
+    },
+    {
+      "source": "/careers",
+      "destination": "/careers.html",
+      "permanent": true
+    }
   ]
 }

@@ -91,3 +91,77 @@ I can't create these for you, but here they are in priority order:
 6. **Custom domain** — a `.com` or `.com.bd` you own outright signals more trust than a `vercel.app` subdomain, both to users and to search engines. Tell me once you have one and I'll repoint every canonical/OG/sitemap URL.
 
 None of this is code I can write — items 1, 2, 3 and 5 specifically need your own Google account, phone number, and real relationships, which is exactly why they're the next step rather than something already done.
+
+
+## Round 3 — December 2026 crawl and on-page audit (2026-12-10)
+
+- Re-checked the current public-page source set and confirmed the sitemap contains the public HTML pages; the intentionally excluded `404.html` and CMS/template pages remain outside the sitemap.
+- Confirmed `robots.txt` allows general crawling, blocks `/cms/`, and advertises the sitemap.
+- Checked all eight dedicated service landing pages: each has a unique title, meta description, canonical URL, one H1, and JSON-LD blocks that parse as valid JSON. The service images have alt text and explicit dimensions.
+- Reviewed key site navigation, service, and blog cross-links; checked fragment links on the reviewed pages and found no missing target IDs.
+- Reviewed deployment workflows: both cPanel FTP and GitHub Pages deploy only from `main`; the SEO work remains isolated on `seo/audit-implementation-dec-2026` and is not deployed by these workflows.
+- Updated homepage/about sitemap `lastmod` values to 2026-12-10 to reflect the changes in this branch.
+- Homepage title/description/H1 are now aligned to the local-intent phrase “digital agency in Dhaka”; keyword map updated to match.
+
+### Outstanding items requiring account data or owner verification
+
+- Search Console overview currently shows 5 not-found (404) URLs, 2 redirect URLs, 9 alternate pages with canonical, and 2 crawled-not-indexed URLs. The overview does not expose the affected URL list; do not create redirects or remove URLs based only on these counts. Export the detailed 404 and crawled-not-indexed URL rows from the relevant Search Console reports before changing URL behavior.
+- Core Web Vitals currently has no field data in Search Console. A Lighthouse/PageSpeed run against the deployed site is still needed before making performance changes.
+- Confirm every listed starting price and any offer markup against current commercial pricing before editing price-related copy or structured data.
+- Google Business Profile verification, genuine customer reviews, and third-party citations/backlinks require owner-controlled accounts and real customer/business information; no reviews, locations, links, or credentials are fabricated here.
+
+### Current implementation boundary
+
+All source changes are on the dedicated SEO branch and reviewed through draft PR #3. No merge or production deployment has been performed. Search ranking is not guaranteed; monitor Search Console after the owner-approved deployment and use the query/page data to prioritize the next content iteration.
+
+
+## Round 4 — owner-provided PageSpeed report and service-area clarification (2026-12-10)
+
+- Reviewed the mobile PageSpeed Insights screenshot supplied by the owner for https://abrarit.com/ (report timestamp shown: 2026-12-10, 1:59:51 PM).
+- Recorded Lighthouse scores: Performance 99, Accessibility 87, Best Practices 100, SEO 100.
+- Recorded lab metrics: FCP 1.5 s, LCP 1.5 s, TBT 0 ms, CLS 0.044, Speed Index 2.2 s.
+- The report displays “No Data” for field data. These are Lighthouse lab results, not a real-user Core Web Vitals field assessment. No desktop report was supplied.
+- Accessibility is the main category to investigate next. The Accessibility section flags insufficient background/foreground contrast. Separately, Best Practices flags undersized/poorly spaced touch targets and a missing main landmark. Added a semantic `<main id="main-content">` wrapper to the homepage on this branch to address the landmark finding; it remains un-deployed and must be re-tested. Exact contrast pairs and touch-target elements still need expanded audit details. Avoid speculative global color changes.
+- Owner clarified that Abrar IT primarily visits clients and also serves customers online. The local SEO plan now treats a Google Business Profile as a possible service-area business only where genuine in-person customer visits occur; the office address should be hidden if customers are not received there. Service areas must be limited to locations actually served in person.
+- Owner asked to postpone customer reviews. Review solicitation, review schema, and rating claims remain out of scope until requested and backed by genuine client feedback.
+- Updated LOCAL-SEO-EXECUTION.md with the owner-provided PSI data, service-area approach, and review deferral.
+
+### Remaining evidence needed
+
+- Search Console export containing the exact 5 not-found (404) URLs; no redirects should be guessed.
+- Expanded PSI Accessibility audit details or a shareable report URL to identify exact failing elements.
+- Confirmation of the actual cities/areas where Abrar IT physically visits clients, before entering service areas in GBP.
+- Owner-controlled GBP account access and verification; no profile has been created or edited.
+
+No merge or production deployment has been performed. The SEO changes remain on the dedicated branch and draft PR.
+
+
+## Round 5 — Search Console 404 remediation (2026-12-10)
+
+Owner supplied the Search Console “Not found (404)” Examples screenshot. It lists exactly five URLs:
+
+1. `http://www.abrarit.com/index.htm`
+2. `http://www.abrarit.com/index.jsp`
+3. `https://www.abrarit.com/services`
+4. `https://www.abrarit.com/services/software-solution`
+5. `https://www.abrarit.com/careers`
+
+Repository review found the corresponding canonical content pages:
+- `/` (homepage)
+- `services.html`
+- `software-development-company-bangladesh.html`
+- `careers.html`
+
+Implemented on the SEO branch:
+- Added permanent redirects for the five legacy paths in `.htaccess`.
+- Added matching permanent redirects in `vercel.json` to keep supported deployment configurations aligned.
+- Added a canonical-host redirect from `www.abrarit.com` to `https://abrarit.com` in `.htaccess`, consistent with the site's non-www canonical URLs.
+- Redirect destinations are direct, relevant equivalents; no redirects point to unrelated pages.
+- No sitemap entries were added for legacy URLs.
+
+Validation and deployment notes:
+- Confirmed all four destination resources exist in the repository tree.
+- Confirmed the five exact path rules and destination mappings are present in both deployment configurations.
+- Live HTTP response/redirect-chain testing could not be performed from this environment. After deploying this branch, test each original URL and confirm it returns a single 301 to the intended canonical destination, then use Search Console “Validate fix”.
+- The current Search Console report is dated 2026-12-07. Google may take time to recrawl and update the issue count.
+- No merge or production deployment has been performed; all changes remain on `seo/audit-implementation-dec-2026`.
