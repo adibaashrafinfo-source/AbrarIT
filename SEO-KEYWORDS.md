@@ -86,3 +86,32 @@ Abrar IT is a local service business, not a global SaaS product — the overwhel
 
 ### Not claimed
 No volume, difficulty or ranking promises. Re-check this list against Search Console each week.
+
+
+## Update 2026-12-10: query priorities and internal-link destinations
+
+### Priority topic clusters (intent-led; not search-volume estimates)
+
+| Cluster | Main target page | Supporting content | Search intent |
+|---|---|---|---|
+| Digital agency / IT agency in Dhaka | `index.html` | About, Contact, verified Business Profile when eligible | Local commercial |
+| Website design company / website design cost in Bangladesh | `web-design-bangladesh.html` | `blog-website-design-cost-bangladesh.html`, `blog-ecommerce-website-cost-bangladesh.html`, `blog-website-speed-conversions.html` | Commercial + informational |
+| Software development company / custom software Bangladesh | `software-development-company-bangladesh.html` | `blog-custom-software-vs-off-the-shelf.html` | Commercial + evaluation |
+| Digital marketing agency / Facebook ads agency Bangladesh | `digital-marketing-agency-bangladesh.html` | `blog-facebook-ads-2026.html` | Commercial + informational |
+| Email and SMS marketing / ecommerce email flows | `email-sms-marketing-bangladesh.html` | `blog-email-flows-ecommerce.html` | Commercial + informational |
+| Graphic design / branding agency Bangladesh | `graphic-design-agency-bangladesh.html` | `blog-rebrand-signs.html` and relevant portfolio examples | Commercial + informational |
+
+### Internal-link improvements queued on a dedicated branch
+
+- Custom software comparison article now links directly to the dedicated software development landing page.
+- Facebook Ads guide now links directly to the dedicated digital marketing landing page.
+- E-commerce email flows guide now links directly to the dedicated email/SMS marketing landing page.
+- Website speed guide now links directly to the dedicated web design landing page.
+
+These are contextual, relevant links, not repeated exact-match footer links. No new pages or keyword-stuffed paragraphs were added.
+
+### Measurement caveat
+
+Search Console URL Inspection currently shows both recently requested blog URLs as **“URL is on Google” / “Page is indexed”** in the open property session. This is a positive status update, but the Pages report can lag behind URL Inspection. Check the Pages report again after its next refresh.
+
+Current query/ranking data still needs a fresh Performance export (Queries + Pages, last 28 days, include clicks, impressions, CTR, average position). Until that is available, this map is an intent-based plan, not a verified ranking/volume report. Do not describe estimated search demand as measured volume.
