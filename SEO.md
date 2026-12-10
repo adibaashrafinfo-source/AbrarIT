@@ -91,3 +91,25 @@ I can't create these for you, but here they are in priority order:
 6. **Custom domain** — a `.com` or `.com.bd` you own outright signals more trust than a `vercel.app` subdomain, both to users and to search engines. Tell me once you have one and I'll repoint every canonical/OG/sitemap URL.
 
 None of this is code I can write — items 1, 2, 3 and 5 specifically need your own Google account, phone number, and real relationships, which is exactly why they're the next step rather than something already done.
+
+
+## Round 3 — December 2026 crawl and on-page audit (2026-12-10)
+
+- Re-checked the current public-page source set and confirmed the sitemap contains the public HTML pages; the intentionally excluded `404.html` and CMS/template pages remain outside the sitemap.
+- Confirmed `robots.txt` allows general crawling, blocks `/cms/`, and advertises the sitemap.
+- Checked all eight dedicated service landing pages: each has a unique title, meta description, canonical URL, one H1, and JSON-LD blocks that parse as valid JSON. The service images have alt text and explicit dimensions.
+- Reviewed key site navigation, service, and blog cross-links; checked fragment links on the reviewed pages and found no missing target IDs.
+- Reviewed deployment workflows: both cPanel FTP and GitHub Pages deploy only from `main`; the SEO work remains isolated on `seo/audit-implementation-dec-2026` and is not deployed by these workflows.
+- Updated homepage/about sitemap `lastmod` values to 2026-12-10 to reflect the changes in this branch.
+- Homepage title/description/H1 are now aligned to the local-intent phrase “digital agency in Dhaka”; keyword map updated to match.
+
+### Outstanding items requiring account data or owner verification
+
+- Search Console overview currently shows 5 not-found (404) URLs, 2 redirect URLs, 9 alternate pages with canonical, and 2 crawled-not-indexed URLs. The overview does not expose the affected URL list; do not create redirects or remove URLs based only on these counts. Export the detailed 404 and crawled-not-indexed URL rows from the relevant Search Console reports before changing URL behavior.
+- Core Web Vitals currently has no field data in Search Console. A Lighthouse/PageSpeed run against the deployed site is still needed before making performance changes.
+- Confirm every listed starting price and any offer markup against current commercial pricing before editing price-related copy or structured data.
+- Google Business Profile verification, genuine customer reviews, and third-party citations/backlinks require owner-controlled accounts and real customer/business information; no reviews, locations, links, or credentials are fabricated here.
+
+### Current implementation boundary
+
+All source changes are on the dedicated SEO branch and reviewed through draft PR #3. No merge or production deployment has been performed. Search ranking is not guaranteed; monitor Search Console after the owner-approved deployment and use the query/page data to prioritize the next content iteration.
