@@ -165,3 +165,39 @@ Validation and deployment notes:
 - Live HTTP response/redirect-chain testing could not be performed from this environment. After deploying this branch, test each original URL and confirm it returns a single 301 to the intended canonical destination, then use Search Console “Validate fix”.
 - The current Search Console report is dated 2026-12-07. Google may take time to recrawl and update the issue count.
 - No merge or production deployment has been performed; all changes remain on `seo/audit-implementation-dec-2026`.
+
+
+## Round 6 — PageSpeed accessibility follow-up (2026-12-10)
+
+Owner-provided mobile PageSpeed Insights screenshot:
+- Performance: 99
+- Accessibility: 87
+- Best Practices: 100
+- SEO: 100
+- Field data: No Data
+- Lab metrics shown: FCP 1.5 s, LCP 1.5 s, TBT 0 ms, CLS 0.044, Speed Index 2.2 s.
+
+Visible audit findings:
+- Accessibility: insufficient background/foreground color contrast.
+- Best Practices: touch targets are undersized or too closely spaced.
+- Best Practices: document does not have a main landmark (addressed in the prior SEO change by wrapping homepage content in `<main id="main-content">`).
+
+Accessibility follow-up implemented on a separate branch:
+- Increased secondary text contrast token from `#938D89` to `#6B6561`.
+- Changed the gold text/icon token from `#F15922` to `#C43C18` for stronger contrast on light backgrounds; decorative brand gradients remain unchanged.
+- Set small buttons, primary navigation links, and dropdown links to a minimum 44px height.
+
+Contrast calculations (WCAG relative luminance, against the site's light background `#FBF9F6`):
+- `#6B6561`: approximately 5.3:1.
+- `#C8401A`: approximately 4.99:1.
+These calculations are token-level checks, not a replacement for re-running the full Lighthouse audit on all page states.
+
+Not yet verified:
+- Exact affected DOM elements from the expanded Lighthouse audit.
+- New live Accessibility score and touch-target results after deployment.
+- Core Web Vitals field data remains unavailable in the supplied screenshot.
+
+Next validation:
+- Run PageSpeed Insights again on mobile and desktop after deployment.
+- Expand the contrast and touch-target audit rows if any failures remain; make only element-specific changes.
+- Search Console currently reports two "Crawled - currently not indexed" and two "Page with redirect" examples (report last updated 2026-12-07); exact URL rows must be exported/inspected before further changes.
