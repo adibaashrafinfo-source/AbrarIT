@@ -14,7 +14,7 @@ Date: 2026-11-27
 
 | Page | Primary keyword | Secondary keywords | Intent |
 |---|---|---|---|
-| `index.html` | digital agency in Bangladesh | digital agency Dhaka, IT agency Bangladesh, premium digital agency | Brand/navigational + broad commercial |
+| `index.html` | digital agency in Dhaka | digital agency in Bangladesh, IT agency Dhaka, premium digital agency | Brand/navigational + local commercial |
 | `about.html` | Abrar IT digital agency Dhaka | digital agency story Bangladesh, Md. Ashraful Islam Abrar IT | Trust/research — evaluating the company |
 | `services.html` | digital services Bangladesh | web design marketing software Bangladesh, IT services Dhaka | Commercial — comparing full offering |
 | `web-design-bangladesh.html` | website design company in Bangladesh | web design Dhaka, website design cost Bangladesh, business website design | Commercial — ready to hire |
