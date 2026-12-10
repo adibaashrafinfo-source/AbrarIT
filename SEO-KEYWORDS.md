@@ -132,3 +132,14 @@ Source files supplied by owner: Chart.csv, Queries.csv, Pages.csv, Countries.csv
 - This export is a small 28-day snapshot (128 impressions); query rows are incomplete and many terms have 1–5 impressions. No reliable search-volume estimates or competitor conclusions can be made.
 - Page-level www/non-www variants appear in the export. Maintain HTTPS non-www canonical URLs and consistent internal links; do not add speculative redirects. Recheck URL Inspection and canonical selection.
 - No review text, client logos, project metrics, office address or case-study claims should be invented.
+
+
+## Update 2026-12-10 — conflict-resolved internal-link priorities
+
+- Software comparison article → `software-development-company-bangladesh.html`.
+- Facebook Ads guide → `digital-marketing-agency-bangladesh.html`.
+- Ecommerce email-flow guide ↔ `email-sms-marketing-bangladesh.html`.
+- Website-speed guide → `web-design-bangladesh.html`.
+- Dedicated service-page navigation entries for Content Writing and Graphic Design now point to their corresponding landing pages.
+
+These links reinforce existing relevant pages; they do not represent measured search volume or guarantee rankings. The current Search Console query sample is small, so continue prioritizing from page-level impressions, clicks and conversions as more data accumulates.
