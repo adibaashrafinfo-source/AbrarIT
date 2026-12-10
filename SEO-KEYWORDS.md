@@ -86,3 +86,10 @@ Abrar IT is a local service business, not a global SaaS product — the overwhel
 
 ### Not claimed
 No volume, difficulty or ranking promises. Re-check this list against Search Console each week.
+
+
+### December 10 update — Email marketing cluster
+
+- Primary service page: `email-sms-marketing-bangladesh.html` — target service intent around email marketing, SMS marketing and automated email flows in Bangladesh.
+- Supporting guide: `blog-email-flows-ecommerce.html` — target informational intent around ecommerce email flows (welcome, abandoned cart, post-purchase, win-back and review/referral requests).
+- Added a contextual service-page link to the guide; the guide already links back to the service page. Search Console currently shows only 4 impressions for “ecommerce email flows” and 3 for “e-commerce email flows” in the visible 3-month query report, so treat this as early directional evidence only.
