@@ -17,14 +17,18 @@ The current public website contact page and homepage show:
 - Published hours on Contact page: Saturday–Thursday, 10:00 AM–8:00 PM
 - Publicly described services: graphic design, digital marketing, website design/development, software solutions, motion graphics, video editing, content writing, and email/SMS marketing.
 
-Important: The public site currently gives only “Dhaka, Bangladesh”, not a street address. A LinkedIn company page has a Khilgaon, Dhaka 1219 location, but this has not been verified as a staffed, customer-facing business premises. Do not enter it as a public Google address unless the owner confirms it meets Google's real-world location requirements.
+## 2. Google Business Profile — service-area business plan
 
-## 2. Google Business Profile setup draft
+Owner confirmation (2026-12-10): Abrar IT primarily visits clients and also provides services online. No customer-facing office address has been confirmed.
 
-### Suggested profile fields
+This supports considering a **service-area business** profile only to the extent that Abrar IT genuinely travels to customers and provides in-person service at their locations. Remote/online-only work by itself is not sufficient for GBP eligibility.
 
-- Exact business name: Abrar IT (do not append keywords such as “Best Digital Agency in Dhaka” to the name).
-- Primary category candidate: Marketing agency (select the closest exact category available in Google's category picker).
+Recommended setup, subject to eligibility and owner verification:
+
+- Exact business name: Abrar IT. Do not append keywords such as “Best Digital Agency in Dhaka”.
+- Business type: service-area business; hide the business address from the public profile if customers are not received at the office.
+- Service areas: add only cities/areas where Abrar IT genuinely travels to serve customers. Do not infer a nationwide coverage area from online service availability.
+- Primary category candidate: Marketing agency (choose the closest exact category available in Google's picker).
 - Additional category candidates, only if available and genuinely representative: Website designer; Graphic designer; Software company.
 - Website: https://abrarit.com/
 - Phone: +880 1719-686459
@@ -35,26 +39,11 @@ Important: The public site currently gives only “Dhaka, Bangladesh”, not a s
 - Service list: Website Design & Development; Custom Software Solutions; Graphic Design & Branding; Digital Marketing; SEO; Motion Graphics; Video Editing; Content Writing; Email & SMS Marketing.
 - Hours currently published on the website: Saturday–Thursday, 10:00 AM–8:00 PM. Confirm these are still accurate before submitting.
 
-### Eligibility and address decision — owner confirmation required
+Do not use a virtual office or an address where the business does not actually operate. Do not create a duplicate profile if one already exists; search for and claim the existing profile first. Profile creation, verification and owner-controlled changes must be completed by the business owner in the authorized Google account.
 
-Google Business Profile is intended for businesses that have in-person customer contact: a staffed real-world storefront/office customers can visit, or a service-area business that travels to customers. An online-only business is not eligible. A virtual office or residential address should not be shown as a storefront unless it meets Google's actual staffing, signage and customer-receiving requirements.
+## 3. Customer reviews — postponed by owner
 
-Choose the correct model before creating or editing the profile:
-1. Storefront/hybrid: enter the real staffed customer-facing office address, and only show it publicly if eligible.
-2. Service-area: if the business travels to customers but customers do not visit the office, hide the address and add only genuine service areas.
-3. Online-only: do not create a Google Business Profile unless the business qualifies through in-person customer contact.
-
-Do not create a duplicate profile if one already exists. Search for and claim the existing profile first.
-
-## 3. Genuine review collection workflow
-
-Do not write reviews on behalf of customers, use staff/family reviews, offer discounts or incentives, or selectively ask only happy customers. Ask real clients for honest feedback after a completed project.
-
-Suggested WhatsApp request:
-
-“আসসালামু আলাইকুম। Abrar IT-এর সঙ্গে কাজ করার জন্য ধন্যবাদ। আমাদের কাজের অভিজ্ঞতা নিয়ে আপনার সৎ মতামত Google-এ শেয়ার করলে ভবিষ্যৎ ক্লায়েন্টরা আমাদের সম্পর্কে ধারণা পেতে পারবেন। ভালো-মন্দ—আপনার বাস্তব অভিজ্ঞতাটাই আমাদের কাছে গুরুত্বপূর্ণ। সময় হলে এখানে আপনার মতামত দিতে পারেন: [Google review link]। ধন্যবাদ।”
-
-Owner action: once the correct Google Business Profile exists and is verified, copy its official review link into the placeholder above. Do not publish a fabricated review URL.
+The owner asked to add customer reviews later. No review solicitation or review markup is being implemented at this stage. Do not publish fabricated testimonials, ratings, review links or AggregateRating schema. When the owner is ready, request honest feedback from genuine clients without incentives or selective solicitation.
 
 ## 4. Local listings and B2B profile opportunities
 
@@ -62,13 +51,13 @@ Prioritise accurate, relevant profiles; do not mass-submit to low-quality direct
 
 | Platform | Opportunity | Action |
 |---|---|---|
-| FindInBD | Bangladesh business directory; basic listing is free | Submit only after confirming exact physical address, hours and phone. https://findinbd.com/add-listing |
-| Clutch | Free company profile; accepts B2B service providers and client references | Claim/create profile, verify company details, then invite real clients for verified reviews. https://clutch.co/get-listed |
+| FindInBD | Bangladesh business directory; basic listing is free | Consider only after confirming the exact business details and whether the listing supports a service-area business. https://findinbd.com/add-listing |
+| Clutch | Free company profile; accepts B2B service providers and client references | Claim/create profile, verify company details; add client references only with genuine client consent. https://clutch.co/get-listed |
 | The Manifest | Existing Abrar IT profile found; linked to Clutch profile ecosystem | Claim/verify the existing profile via Clutch and correct outdated/inaccurate details before adding case studies. https://themanifest.com/company/abrar-it |
-| LinkedIn | Existing Abrar IT company page found | Ensure name, website, service description and location match the official website; use its public company URL as a brand citation. https://bd.linkedin.com/company/abrar-it |
+| LinkedIn | Existing Abrar IT company page found | Ensure name, website, service description and location match the official website. https://bd.linkedin.com/company/abrar-it |
 | Incubator Bangladesh | Free startup profile directory | Use only if Abrar IT meets the platform's startup listing criteria; not a guaranteed fit for an established agency. https://incubator.bd/startups |
 
-The Manifest result currently shows “Hazigonj, Bangladesh” and no client reviews. Verify and correct the location before treating it as a trusted citation. The LinkedIn page shows Khilgaon, Dhaka 1219; confirm whether this is the actual business address before using it elsewhere.
+The Manifest result currently shows “Hazigonj, Bangladesh” and no client reviews. Verify and correct the location before treating it as a trusted citation. A LinkedIn page shows Khilgaon, Dhaka 1219; do not reuse that as a public office address unless it is confirmed as a real customer-facing premises.
 
 ## 5. Backlink acquisition plan
 
@@ -82,20 +71,38 @@ Prioritise:
 
 Do not buy links, automate submissions, use link farms, exchange links at scale, or place keyword-stuffed footer links. Google's spam policies identify these as link spam or manipulative practices.
 
-## 6. Search Console 404 and performance measurement blockers
+## 6. Search Console 404 and performance measurement
 
-The Search Console overview available during this review shows 5 “Not found (404)” URLs, 2 “Page with redirect”, 9 “Alternate page with proper canonical tag”, and 2 “Crawled – currently not indexed”. The overview did not expose the five URL values, so no redirect was guessed or added.
+The Search Console overview available during the review showed 5 “Not found (404)” URLs, 2 “Page with redirect”, 9 “Alternate page with proper canonical tag”, and 2 “Crawled – currently not indexed”. The overview did not expose the five URL values, so no redirect was guessed or added.
 
 Required evidence to finish 404 remediation:
 - Export the “Not found (404)” URL table from Search Console > Indexing > Pages.
 - For each URL, inspect whether it is a valid page that moved (301 to the exact replacement), intentionally removed (retain 404/410), or an internal link mistake (fix the source link).
 - After changes, request validation in Search Console.
 
-PageSpeed Insights / Core Web Vitals:
-- A live PSI report could not be retrieved in this run, and Search Console currently reports no Core Web Vitals field data for mobile or desktop.
-- Do not claim a PSI score or field CWV result until a real report is available.
-- Test the live homepage and key service pages on mobile and desktop, recording LCP, INP, CLS, TTFB, and Lighthouse Performance/Accessibility/Best Practices/SEO.
-- Prioritise image payloads, render-blocking CSS/JS, font loading, layout shifts and server response only where the report identifies them.
+### PageSpeed Insights — owner-provided mobile report
+
+Report date shown in screenshot: 10 December 2026, 1:59:51 PM. Test URL: https://abrarit.com/
+
+| Lighthouse category / metric | Mobile result |
+|---|---:|
+| Performance | 99 |
+| Accessibility | 87 |
+| Best Practices | 100 |
+| SEO | 100 |
+| First Contentful Paint | 1.5 s |
+| Largest Contentful Paint | 1.5 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0.044 |
+| Speed Index | 2.2 s |
+| Field data | No Data |
+
+Interpretation:
+- Lab performance is excellent in this run. No performance optimization should be made blindly; preserve the current result and retest after any frontend changes.
+- The report says “No Data” for real-user field data. The Lighthouse run is not proof that Chrome UX Report/Core Web Vitals field data is available or passing.
+- Accessibility 87 is the main Lighthouse category to investigate. The visible report flags color contrast and touch-target/label-related opportunities. Inspect the expanded audit details and fix the exact affected elements; do not globally change brand colors without checking contrast.
+- Best Practices and SEO both score 100 in this mobile run.
+- This screenshot is a mobile report only; no desktop result was supplied.
 
 ## 7. Deployment boundary
 
