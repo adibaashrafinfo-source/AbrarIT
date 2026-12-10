@@ -13,7 +13,7 @@
   --color-surface: #FFFFFF;
   --color-ink: #161414;
   --color-ink-soft: #5B5654;
-  --color-ink-faint: #938D89;
+  --color-ink-faint: #6B6561; /* stronger contrast for secondary text */
   --color-border: #ECE3DA;
   --color-border-strong: #DCD0C4;
 
@@ -23,7 +23,7 @@
   --color-teal: #F15922;
   --color-orange: #F15922;
   --color-orange-dark: #C8401A;
-  --color-gold: #F15922;
+  --color-gold: #C8401A; /* accessible text/icon contrast on light surfaces */
   --color-gold-soft: #FFB58A;
 
   --gradient-brand: linear-gradient(120deg, #FF8A4D 0%, #F15922 50%, #C8401A 100%);
@@ -128,7 +128,7 @@ h1,h2,h3,h4{ font-family:var(--font-display); font-weight:600; line-height:1.15;
 }
 .btn-ghost-light:hover{ background:rgba(255,255,255,.18); transform:translateY(-3px); }
 .btn:hover svg{ transform: translateX(3px); }
-.btn-sm{ padding:11px 22px; font-size:.88rem; }
+.btn-sm{ padding:13px 22px; min-height:44px; font-size:.88rem; }
 .btn-block{ width:100%; }
 
 /* ---------- Header ---------- */
@@ -159,7 +159,7 @@ h1,h2,h3,h4{ font-family:var(--font-display); font-weight:600; line-height:1.15;
 .main-nav{ display:flex; align-items:center; gap:4px; }
 .main-nav > ul{ display:flex; align-items:center; gap:4px; }
 .main-nav a.nav-link{
-  display:flex; align-items:center; gap:6px; padding:11px 18px; border-radius:var(--radius-pill);
+  display:flex; align-items:center; gap:6px; min-height:44px; padding:11px 18px; border-radius:var(--radius-pill);
   font-size:.93rem; font-weight:500; color:var(--color-ink-soft); transition: all .3s var(--ease); position:relative;
 }
 .main-nav a.nav-link:hover, .main-nav a.nav-link.active{ color:var(--color-primary); background:var(--color-primary-100); }
@@ -170,7 +170,7 @@ h1,h2,h3,h4{ font-family:var(--font-display); font-weight:600; line-height:1.15;
   padding:10px; opacity:0; visibility:hidden; transform:translateY(8px); transition: all .3s var(--ease);
 }
 .nav-item.has-dropdown:hover .dropdown{ opacity:1; visibility:visible; transform:translateY(0); }
-.dropdown a{ display:block; padding:11px 14px; border-radius:10px; font-size:.9rem; color:var(--color-ink-soft); font-weight:500; }
+.dropdown a{ display:flex; align-items:center; min-height:44px; padding:11px 14px; border-radius:10px; font-size:.9rem; color:var(--color-ink-soft); font-weight:500; }
 .dropdown a:hover{ background:var(--color-bg-alt); color:var(--color-primary); }
 
 .header-actions{ display:flex; align-items:center; gap:14px; }
