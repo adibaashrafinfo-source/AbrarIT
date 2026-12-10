@@ -177,3 +177,17 @@ Validation and deployment notes:
 - Recheck Search Console after Google recrawls the page; compare impressions and CTR over a sufficiently larger period before making further changes.
 
 This change is on a dedicated draft PR branch only. It has not been merged or deployed to production.
+
+
+## Conflict-resolved SEO batch — 2026-12-10
+
+Applied to the current `main` baseline after reviewing the original draft changes:
+
+- Accessibility follow-up: improved secondary-text contrast token, adjusted gold text/icon token, and set small buttons, primary navigation links and dropdown links to a 44px minimum height. The prior owner-provided Lighthouse snapshot was Performance 99, Accessibility 87, Best Practices 100 and SEO 100; a fresh Lighthouse run is still required to verify the effect.
+- Search Console indexing review: the two recently crawled blog URLs were requested for indexing by the owner and subsequently showed “URL is on Google” / “Page is indexed” in URL Inspection. The Pages report may lag. HTTP homepage variants remain intentional redirects to the HTTPS non-www canonical.
+- Digital Marketing snippet: updated meta, Open Graph and Twitter descriptions to describe the page's existing Facebook/Instagram ads, Google Ads, SEO and campaign optimization services. Title and visible content remain unchanged.
+- Email & SMS cluster: refined service/blog descriptions across meta, Open Graph, Twitter and relevant JSON-LD; added a contextual two-way service-guide connection.
+- Internal links: blog articles now link directly to relevant dedicated landing pages for software development, digital marketing, email/SMS marketing and web design. The Content Writing and Graphic Design dropdown entries on their own service pages now point to their dedicated landing pages.
+- No client outcomes, reviews, search volumes, new prices or ranking guarantees were invented.
+
+Validation boundary: source-level link and metadata checks are required before merge; after deployment, re-run mobile and desktop PageSpeed and monitor Search Console after Google recrawls the affected URLs. Search Console samples are low-volume and directional only.
