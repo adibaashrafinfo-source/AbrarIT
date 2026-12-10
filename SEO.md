@@ -184,12 +184,12 @@ Visible audit findings:
 
 Accessibility follow-up implemented on a separate branch:
 - Increased secondary text contrast token from `#938D89` to `#6B6561`.
-- Changed the gold text/icon token from `#F15922` to `#C8401A` for stronger contrast on light backgrounds; decorative brand gradients remain unchanged.
+- Changed the gold text/icon token from `#F15922` to `#C43C18` for stronger contrast on light backgrounds; decorative brand gradients remain unchanged.
 - Set small buttons, primary navigation links, and dropdown links to a minimum 44px height.
 
 Contrast calculations (WCAG relative luminance, against the site's light background `#FBF9F6`):
 - `#6B6561`: approximately 5.3:1.
-- `#C8401A`: approximately 4.75:1.
+- `#C8401A`: approximately 4.99:1.
 These calculations are token-level checks, not a replacement for re-running the full Lighthouse audit on all page states.
 
 Not yet verified:
