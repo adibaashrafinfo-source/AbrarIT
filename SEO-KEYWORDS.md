@@ -86,3 +86,49 @@ Abrar IT is a local service business, not a global SaaS product — the overwhel
 
 ### Not claimed
 No volume, difficulty or ranking promises. Re-check this list against Search Console each week.
+
+
+## Google Search Console Performance Review — owner export (Last 28 days, 2026-12-10)
+
+Source files supplied by owner: Chart.csv, Queries.csv, Pages.csv, Countries.csv, Devices.csv, Filters.csv, Search appearance.csv. Search type: Web. Date filter: Last 28 days. The chart export contains daily rows through 2026-12-07; Search Console may omit zero-activity dates.
+
+### Overall
+- 7 clicks, 128 impressions, 5.47% overall CTR, average position approximately 14.5 (owner's earlier overview showed these aggregate values; chart confirms 7 clicks and 128 impressions).
+- Bangladesh: 4 clicks / 73 impressions / 5.48% CTR / avg position 14.33.
+- India: 3 clicks / 18 impressions / 16.67% CTR / avg position 7.94. Remaining countries: 0 clicks / 37 impressions combined.
+- Desktop: 6 clicks / 77 impressions / 7.79% CTR / avg position 15.34.
+- Mobile: 1 click / 50 impressions / 2.00% CTR / avg position 13.50. Tablet: 0 / 1.
+- Query export contains 22 visible queries, 4 clicks and 41 impressions; it does not account for all property impressions. Do not sum the query export as the site total. Search Appearance export is empty.
+
+### Visible query opportunities (low sample sizes; directional only)
+- `digital marketing agency`: 5 impressions, 0 clicks, avg position 29.8 — strengthen the dedicated digital marketing landing page and related supporting content.
+- `ecommerce email flows` + `e-commerce email flows`: 7 impressions combined, 0 clicks; reported average positions 31.0 and 21.67 — support the email/SMS landing page with useful ecommerce email-flow content and contextual links.
+- `it agency in dhaka`: 2 impressions, 0 clicks, avg position 9.5 — align homepage/local messaging naturally with Dhaka service intent; low volume sample, not proof of search demand.
+- `content writing services`: 3 impressions, 0 clicks, avg position 6.33; related Bangladesh variants show positions 59 and 86 — inspect the content-writing landing page's search snippet and ensure it clearly communicates audience, deliverables, proof and contact path.
+- `graphic design services bangladesh`: 1 impression, avg position 20; `branding agency in bangladesh`: 1 impression, avg position 16 — continue portfolio-backed service page improvements.
+- `motion graphics service`: 1 click / 1 impression / avg position 3; page data shows motion graphics page 10 impressions across www/non-www variants, 1 click. Keep this page supported by portfolio proof and relevant internal links.
+- Brand query `abrar it`: 2 clicks / 6 impressions / position 1.
+- A careers/job-intent query generated 1 click and 2 impressions; not a commercial service keyword.
+
+### Page-level priorities (www and non-www rows grouped by path for diagnosis)
+- Homepage: 42 impressions, 4 clicks, 9.52% CTR, avg position 9.76.
+- About: 26 impressions, 1 click across www/non-www rows.
+- Graphic design landing page: 14 impressions, 0 clicks across variants.
+- Email flows blog: 12 impressions, 0 clicks, avg position 24.17.
+- Content writing landing page: 10 impressions, 0 clicks, avg position 38.40.
+- Motion graphics landing page: 10 impressions, 1 click across variants.
+- Contact: 6 impressions, 0 clicks across variants.
+- Digital marketing landing page: 5 impressions, 0 clicks, avg position 29.80.
+
+### Prioritized next actions
+1. Improve mobile conversion/clarity and mobile search snippet for the pages already receiving impressions; mobile CTR is 2% vs desktop 7.79%.
+2. Improve digital marketing landing page around the observed broad query; add concrete service deliverables and links to relevant case studies only where genuine evidence exists.
+3. Review content-writing page for clear intent match, helpful examples, service scope, author/company trust signals and prominent CTA; don't add unsupported claims.
+4. Improve graphic-design landing page with genuine portfolio examples and concise service-specific copy.
+5. Expand ecommerce email-flow article with practical flow examples (welcome, abandoned cart, post-purchase) and contextual links; avoid keyword repetition.
+6. Continue strengthening Dhaka local relevance in homepage, contact details and eligible service-area Business Profile.
+
+### Important limitations
+- This export is a small 28-day snapshot (128 impressions); query rows are incomplete and many terms have 1–5 impressions. No reliable search-volume estimates or competitor conclusions can be made.
+- Page-level www/non-www variants appear in the export. Maintain HTTPS non-www canonical URLs and consistent internal links; do not add speculative redirects. Recheck URL Inspection and canonical selection.
+- No review text, client logos, project metrics, office address or case-study claims should be invented.
