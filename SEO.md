@@ -113,3 +113,24 @@ None of this is code I can write — items 1, 2, 3 and 5 specifically need your 
 ### Current implementation boundary
 
 All source changes are on the dedicated SEO branch and reviewed through draft PR #3. No merge or production deployment has been performed. Search ranking is not guaranteed; monitor Search Console after the owner-approved deployment and use the query/page data to prioritize the next content iteration.
+
+
+## Round 4 — owner-provided PageSpeed report and service-area clarification (2026-12-10)
+
+- Reviewed the mobile PageSpeed Insights screenshot supplied by the owner for https://abrarit.com/ (report timestamp shown: 2026-12-10, 1:59:51 PM).
+- Recorded Lighthouse scores: Performance 99, Accessibility 87, Best Practices 100, SEO 100.
+- Recorded lab metrics: FCP 1.5 s, LCP 1.5 s, TBT 0 ms, CLS 0.044, Speed Index 2.2 s.
+- The report displays “No Data” for field data. These are Lighthouse lab results, not a real-user Core Web Vitals field assessment. No desktop report was supplied.
+- Accessibility is the main category to investigate next. The screenshot visibly flags color-contrast and touch-target/label-related opportunities; exact affected elements must be confirmed by expanding the PSI audit details before code changes. Avoid speculative global color changes.
+- Owner clarified that Abrar IT primarily visits clients and also serves customers online. The local SEO plan now treats a Google Business Profile as a possible service-area business only where genuine in-person customer visits occur; the office address should be hidden if customers are not received there. Service areas must be limited to locations actually served in person.
+- Owner asked to postpone customer reviews. Review solicitation, review schema, and rating claims remain out of scope until requested and backed by genuine client feedback.
+- Updated LOCAL-SEO-EXECUTION.md with the owner-provided PSI data, service-area approach, and review deferral.
+
+### Remaining evidence needed
+
+- Search Console export containing the exact 5 not-found (404) URLs; no redirects should be guessed.
+- Expanded PSI Accessibility audit details or a shareable report URL to identify exact failing elements.
+- Confirmation of the actual cities/areas where Abrar IT physically visits clients, before entering service areas in GBP.
+- Owner-controlled GBP account access and verification; no profile has been created or edited.
+
+No merge or production deployment has been performed. The SEO changes remain on the dedicated branch and draft PR.
