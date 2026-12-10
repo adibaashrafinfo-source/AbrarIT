@@ -165,3 +165,34 @@ Validation and deployment notes:
 - Live HTTP response/redirect-chain testing could not be performed from this environment. After deploying this branch, test each original URL and confirm it returns a single 301 to the intended canonical destination, then use Search Console “Validate fix”.
 - The current Search Console report is dated 2026-12-07. Google may take time to recrawl and update the issue count.
 - No merge or production deployment has been performed; all changes remain on `seo/audit-implementation-dec-2026`.
+
+
+## Round 7 — Search Console indexing review (owner screenshots, 2026-12-10)
+
+### Crawled — currently not indexed (2 URLs)
+1. `https://abrarit.com/blog-ecommerce-website-cost-bangladesh.html` — last crawled 2026-12-09.
+2. `https://abrarit.com/blog-website-design-cost-bangladesh.html` — last crawled 2026-12-09.
+
+Repository review on `main` confirms:
+- Both HTML files exist.
+- Each page has a unique, self-referencing HTTPS canonical URL.
+- Each page has a distinct title, meta description, and one matching H1.
+- Both URLs are already included in `sitemap.xml` (lastmod 2026-12-08).
+- Approximate extracted body lengths are 977 words and 703 words respectively.
+- Both pages include links to relevant service pages, related blog posts, and contact page.
+
+Assessment:
+- These pages were only crawled one day before the supplied Search Console screenshot and were added to the sitemap two days before that crawl. The current evidence does not show a technical indexing defect. Do not change canonical tags or create redirects for these URLs.
+- Recommended next step: use URL Inspection for each exact canonical URL and click “Request indexing” once per URL. Then allow Google time to process. Recheck after recrawl; if still excluded, inspect rendered content, duplication, and internal link discovery before changing content.
+
+### Page with redirect (2 URLs)
+1. `http://www.abrarit.com/` — last crawled 2026-11-30.
+2. `http://abrarit.com/` — last crawled 2026-11-26.
+
+Assessment:
+- These are HTTP homepage variants. The intended canonical is `https://abrarit.com/`.
+- The live cPanel redirect test for the five 404 URLs was owner-confirmed successful; the site's .htaccess contains www-to-non-www and HTTP-to-HTTPS rules.
+- These two Search Console entries are expected alternate HTTP URLs, not errors requiring redirect-to-content changes. Keep them out of the sitemap and retain the HTTPS homepage as the canonical URL.
+- No additional redirect rules are required based on these two examples.
+
+Owner screenshots show the Search Console report last updated 2026-12-07. No further validation action is required for the two intentional HTTP variants.
