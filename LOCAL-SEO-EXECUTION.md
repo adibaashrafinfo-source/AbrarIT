@@ -100,7 +100,7 @@ Report date shown in screenshot: 10 December 2026, 1:59:51 PM. Test URL: https:/
 Interpretation:
 - Lab performance is excellent in this run. No performance optimization should be made blindly; preserve the current result and retest after any frontend changes.
 - The report says “No Data” for real-user field data. The Lighthouse run is not proof that Chrome UX Report/Core Web Vitals field data is available or passing.
-- Accessibility 87 is the main Lighthouse category to investigate. The visible report flags color contrast and touch-target/label-related opportunities. Inspect the expanded audit details and fix the exact affected elements; do not globally change brand colors without checking contrast.
+- Accessibility 87 is the main Lighthouse category to investigate. The Accessibility section flags insufficient background/foreground color contrast. Separately, the Best Practices section flags undersized/poorly spaced touch targets and a missing main landmark. A semantic `<main id="main-content">` landmark has now been added around the homepage content on the SEO branch; this is not yet deployed or re-tested. Inspect expanded audit details to identify the exact contrast pairs and touch-target elements before changing them; do not globally change brand colors or sizes without checking the affected elements.
 - Best Practices and SEO both score 100 in this mobile run.
 - This screenshot is a mobile report only; no desktop result was supplied.
 
