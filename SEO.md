@@ -134,3 +134,34 @@ All source changes are on the dedicated SEO branch and reviewed through draft PR
 - Owner-controlled GBP account access and verification; no profile has been created or edited.
 
 No merge or production deployment has been performed. The SEO changes remain on the dedicated branch and draft PR.
+
+
+## Round 5 — Search Console 404 remediation (2026-12-10)
+
+Owner supplied the Search Console “Not found (404)” Examples screenshot. It lists exactly five URLs:
+
+1. `http://www.abrarit.com/index.htm`
+2. `http://www.abrarit.com/index.jsp`
+3. `https://www.abrarit.com/services`
+4. `https://www.abrarit.com/services/software-solution`
+5. `https://www.abrarit.com/careers`
+
+Repository review found the corresponding canonical content pages:
+- `/` (homepage)
+- `services.html`
+- `software-development-company-bangladesh.html`
+- `careers.html`
+
+Implemented on the SEO branch:
+- Added permanent redirects for the five legacy paths in `.htaccess`.
+- Added matching permanent redirects in `vercel.json` to keep supported deployment configurations aligned.
+- Added a canonical-host redirect from `www.abrarit.com` to `https://abrarit.com` in `.htaccess`, consistent with the site's non-www canonical URLs.
+- Redirect destinations are direct, relevant equivalents; no redirects point to unrelated pages.
+- No sitemap entries were added for legacy URLs.
+
+Validation and deployment notes:
+- Confirmed all four destination resources exist in the repository tree.
+- Confirmed the five exact path rules and destination mappings are present in both deployment configurations.
+- Live HTTP response/redirect-chain testing could not be performed from this environment. After deploying this branch, test each original URL and confirm it returns a single 301 to the intended canonical destination, then use Search Console “Validate fix”.
+- The current Search Console report is dated 2026-12-07. Google may take time to recrawl and update the issue count.
+- No merge or production deployment has been performed; all changes remain on `seo/audit-implementation-dec-2026`.
