@@ -165,3 +165,12 @@ Validation and deployment notes:
 - Live HTTP response/redirect-chain testing could not be performed from this environment. After deploying this branch, test each original URL and confirm it returns a single 301 to the intended canonical destination, then use Search Console “Validate fix”.
 - The current Search Console report is dated 2026-12-07. Google may take time to recrawl and update the issue count.
 - No merge or production deployment has been performed; all changes remain on `seo/audit-implementation-dec-2026`.
+
+
+## Search snippet refinement — Digital Marketing page (2026-12-10)
+
+Search Console's recent 28-day query export showed the query `digital marketing agency` with 5 impressions, 0 clicks and an average position of 29.8. This is a small sample and does not establish search demand or a stable ranking trend.
+
+Updated the page's meta description and matching Open Graph / Twitter descriptions to name the visible service areas more clearly: Facebook and Instagram ads, Google Ads, SEO, and campaign optimization for businesses in Bangladesh. The page title and on-page content were left unchanged. No performance, sales, pricing or ranking outcome is promised in the new snippet.
+
+Recheck impressions, clicks and CTR after Google recrawls the page; do not infer impact from the initial low-volume sample.
