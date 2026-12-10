@@ -177,3 +177,14 @@ Validation and deployment notes:
 - Recheck Search Console after Google recrawls the page; compare impressions and CTR over a sufficiently larger period before making further changes.
 
 This change is on a dedicated draft PR branch only. It has not been merged or deployed to production.
+
+
+## Round 7 — Email & SMS service and ecommerce email-flow content (2026-12-10)
+
+- Reviewed the current Google Search Console Performance report (3-month view; data chart through 2026-12-07). Visible query rows include “ecommerce email flows” (4 impressions, 0 clicks, average position 31.0) and “e-commerce email flows” (3 impressions, 0 clicks, average position 21.7). These are tiny samples and are query-level signals; the current view did not establish which exact URL received each impression.
+- Refined the Email & SMS Marketing landing page snippet to identify its existing core automations (welcome, abandoned-cart, post-purchase and win-back), Bangladesh relevance and the published starting package price of ৳1,500/month. Kept title, canonical, visible pricing and service claims unchanged. Matched meta, Open Graph, Twitter and Service structured data descriptions.
+- Refined the ecommerce email-flow blog snippet to state the five topics more directly and retained the existing title and article content. Matched meta, Open Graph, Twitter and BlogPosting structured data descriptions.
+- Added one contextual internal link from the Email & SMS service page to the existing ecommerce email-flows guide. The blog already links back to the Email & SMS service page, so this strengthens the two-way topical connection without creating a new page or duplicating content.
+- Recheck Search Console after recrawl; compare page-level impressions and CTR after a larger observation window. No ranking or revenue outcome is guaranteed.
+
+These changes are on a dedicated draft PR branch and have not been merged or deployed.
