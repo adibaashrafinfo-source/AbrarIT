@@ -23,7 +23,7 @@
   --color-teal: #F15922;
   --color-orange: #F15922;
   --color-orange-dark: #C8401A;
-  --color-gold: #C8401A; /* accessible text/icon contrast on light surfaces */
+  --color-gold: #C43C18; /* accessible text/icon contrast on light surfaces */
   --color-gold-soft: #FFB58A;
 
   --gradient-brand: linear-gradient(120deg, #FF8A4D 0%, #F15922 50%, #C8401A 100%);
