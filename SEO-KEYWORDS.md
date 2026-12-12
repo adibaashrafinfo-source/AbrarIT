@@ -42,6 +42,8 @@ Homepage Website Design card should link directly to `web-design-bangladesh.html
 Do not promise rankings, performance scores or conversion outcomes. Keep starting price/timeline claims aligned with current published offers and scope.
 
 ## Blog post keyword targets (already live)
+| `blog-choose-website-development-company-bangladesh.html` | how to choose a website development company in Bangladesh; website developer checklist; compare web development agency Bangladesh | Informational / commercial investigation — links to `web-design-bangladesh.html` |
+
 
 | Post | Long-tail keyword targeted |
 |---|---|
