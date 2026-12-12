@@ -30,6 +30,17 @@ Date: 2026-11-27
 | `careers.html` | digital agency jobs in Bangladesh | IT jobs Dhaka, work at Abrar IT | Recruitment |
 | `contact.html` | contact digital agency Dhaka | Abrar IT phone number, Abrar IT email | Navigational — ready to reach out |
 
+## Website development primary SEO focus — 2026-12-12
+
+Primary commercial landing page: `web-design-bangladesh.html` (existing URL; do not create a duplicate landing page).
+
+Primary keyword theme: website design and development company in Bangladesh.
+Supporting themes: website development company Bangladesh, website design company Bangladesh, business website development, corporate website development, e-commerce website development, website development Dhaka, mobile-friendly website design.
+
+Homepage Website Design card should link directly to `web-design-bangladesh.html`, not the generic `services.html#web-design` section. Keep the service page as the canonical target and build supporting blog content around distinct informational intent (cost, platform comparisons, ecommerce planning) with contextual links back to the landing page.
+
+Do not promise rankings, performance scores or conversion outcomes. Keep starting price/timeline claims aligned with current published offers and scope.
+
 ## Blog post keyword targets (already live)
 
 | Post | Long-tail keyword targeted |
