@@ -42,9 +42,9 @@ Homepage Website Design card should link directly to `web-design-bangladesh.html
 Do not promise rankings, performance scores or conversion outcomes. Keep starting price/timeline claims aligned with current published offers and scope.
 
 ## Blog post keyword targets (already live)
-
 | Post | Long-tail keyword targeted |
 |---|---|
+| `blog-choose-website-development-company-bangladesh.html` | how to choose a website development company in Bangladesh; website developer checklist; compare web development agency Bangladesh |
 | `blog-rebrand-signs.html` | signs it's time to rebrand / when to rebrand a business |
 | `blog-website-speed-conversions.html` | website speed and conversions / why is my website slow |
 | `blog-facebook-ads-2026.html` | facebook ads strategy 2026 / what works on facebook ads now |
