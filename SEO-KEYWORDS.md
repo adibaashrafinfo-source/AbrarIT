@@ -30,6 +30,24 @@ Date: 2026-11-27
 | `careers.html` | digital agency jobs in Bangladesh | IT jobs Dhaka, work at Abrar IT | Recruitment |
 | `contact.html` | contact digital agency Dhaka | Abrar IT phone number, Abrar IT email | Navigational — ready to reach out |
 
+## Updated primary business focus — 2026-12-12
+
+Abrar IT's primary commercial SEO focus is website development and custom software development. Within software, the confirmed service themes are ERP, CRM, inventory management and business process automation. Treat these as service capabilities to scope per client; do not imply every project includes every module.
+
+| Page | Primary keyword | Supporting keyword themes | Intent |
+|---|---|---|---|
+| `web-design-bangladesh.html` | website design company in Bangladesh | website development company Bangladesh, business website development, e-commerce website development, web design Dhaka | Commercial — ready to hire |
+| `software-development-company-bangladesh.html` | software development company in Bangladesh | custom software development Bangladesh, ERP software development Bangladesh, CRM software development Bangladesh, inventory management software Bangladesh, business automation solutions Bangladesh, web application development Bangladesh | Commercial — ready to hire |
+
+### Supporting content cluster to plan
+- ERP software: when a business needs a custom ERP, common modules to scope, and implementation planning.
+- CRM software: lead/customer workflow, follow-up process, service history and reporting.
+- Inventory management: stock movement, purchasing, sales, warehouse and reporting workflows.
+- Business automation: identifying repetitive tasks and choosing integrations or custom applications.
+- Custom software vs off-the-shelf: link to the main software development service page.
+
+Do not create thin near-duplicate landing pages for each phrase. First strengthen the main software service page and publish genuinely useful supporting guides. Only split into dedicated ERP/CRM/inventory service pages later if there is distinct service scope, proof and enough unique content. Search volumes and rankings are unknown until supported by Search Console or a keyword research tool.
+
 ## Blog post keyword targets (already live)
 
 | Post | Long-tail keyword targeted |
