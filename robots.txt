@@ -40,3 +40,4 @@ User-agent: CCBot
 Disallow: /
 
 Sitemap: https://abrarit.com/sitemap.xml
+Sitemap: https://abrarit.com/blog/sitemap.xml

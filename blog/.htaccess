@@ -1,0 +1,29 @@
+# Abrar IT blog (Distribb articles). Articles live in _data/ (created on the
+# server by receive.php, never in git) and are rendered by post.php.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /blog/
+  # Same canonical host and HTTPS rules as the site root (a folder's own
+  # rewrite rules replace the parent's, so they are repeated here)
+  RewriteCond %{HTTP_HOST} ^www\.abrarit\.com$ [NC]
+  RewriteRule ^ https://abrarit.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+  # Private folders: never served directly
+  RewriteRule ^(_data|inc)(/|$) - [F,L]
+  # /blog/sitemap.xml -> sitemap.php
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+  # /blog/some-slug -> /blog/some-slug/
+  RewriteRule ^([a-z0-9-]+)$ /blog/$1/ [R=301,L]
+  # /blog/some-slug/ -> post.php?slug=some-slug
+  RewriteRule ^([a-z0-9-]+)/$ post.php?slug=$1 [L,QSA]
+</IfModule>
+
+# Articles use feature images hosted by Distribb on https, so this folder
+# allows https images; everything else matches the site-wide policy.
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+</IfModule>
