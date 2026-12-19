@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const mount = document.getElementById('footer-placeholder');
   if (!mount) return;
 
-  mount.innerHTML = `
+  if (!mount.children.length) mount.innerHTML = `
     <div class="footer-top">
       <div class="container">
         <div class="footer-grid">
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <ul>
               <li><a href="graphic-design-agency-bangladesh.html">Graphic Design</a></li>
               <li><a href="digital-marketing-agency-bangladesh.html">Digital Marketing</a></li>
-              <li><a href="web-design-bangladesh.html">Website Design</a></li>
+              <li><a href="web-design-bangladesh.html">Website Design &amp; Development</a></li>
               <li><a href="software-development-company-bangladesh.html">Software Solutions</a></li>
               <li><a href="motion-graphics-bangladesh.html">Motion Graphics</a></li>
               <li><a href="video-editing-services-bangladesh.html">Video Editing</a></li>
@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span>&copy; ${new Date().getFullYear()} Abrar IT. All rights reserved.</span>
+        <span>&copy; <span id="footer-year"></span> Abrar IT. All rights reserved.</span>
         <div class="legal-links">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms of Service</a>
@@ -74,6 +74,9 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     </div>
   `;
+
+  const yearEl = document.getElementById('footer-year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   const floatStack = document.createElement('div');
   floatStack.className = 'float-stack';

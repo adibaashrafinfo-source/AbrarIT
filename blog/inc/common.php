@@ -180,14 +180,14 @@ function blog_header(): string {
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
           </a>
           <div class="dropdown">
-            <a href="/services.html#graphic-design">Graphic Design</a>
-            <a href="/services.html#digital-marketing">Digital Marketing</a>
-            <a href="/services.html#web-design">Website Design</a>
-            <a href="/services.html#software">Software Solutions</a>
-            <a href="/services.html#motion">Motion Graphics</a>
-            <a href="/services.html#video">Video Editing</a>
-            <a href="/services.html#content">Content Writing</a>
-            <a href="/services.html#email">Email &amp; SMS Marketing</a>
+            <a href="/graphic-design-agency-bangladesh.html">Graphic Design</a>
+            <a href="/digital-marketing-agency-bangladesh.html">Digital Marketing</a>
+            <a href="/web-design-bangladesh.html">Website Design &amp; Development</a>
+            <a href="/software-development-company-bangladesh.html">Software Solutions</a>
+            <a href="/motion-graphics-bangladesh.html">Motion Graphics</a>
+            <a href="/video-editing-services-bangladesh.html">Video Editing</a>
+            <a href="/content-writing-services-bangladesh.html">Content Writing</a>
+            <a href="/email-sms-marketing-bangladesh.html">Email &amp; SMS Marketing</a>
           </div>
         </li>
         <li class="nav-item"><a href="/about.html" class="nav-link">About Us</a></li>

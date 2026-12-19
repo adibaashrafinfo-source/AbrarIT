@@ -55,6 +55,11 @@
       "source": "/careers",
       "destination": "/careers.html",
       "permanent": true
+    },
+    {
+      "source": "/web-design-company-dhaka.html",
+      "destination": "/web-design-bangladesh.html",
+      "permanent": true
     }
   ]
 }
