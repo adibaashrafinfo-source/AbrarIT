@@ -26,4 +26,5 @@ Service area: Dhaka and all of Bangladesh. Work is handled online over calls, Wh
 ## Guides
 
 - [Website design cost in Bangladesh](https://abrarit.com/blog-website-design-cost-bangladesh.html)
+- [ওয়েবসাইট বানাতে কত টাকা লাগে (Bangla)](https://abrarit.com/blog-website-banate-koto-taka.html)
 - [E-commerce website cost in Bangladesh](https://abrarit.com/blog-ecommerce-website-cost-bangladesh.html)
