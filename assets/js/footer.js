@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a href="index.html" class="brand">
-              <img src="assets/img/logo.png" alt="Abrar IT — Your Journey To Digital Excellence" class="brand-logo" width="178" height="50">
+            <a href="/index.html" class="brand">
+              <img src="/assets/img/logo.png" alt="Abrar IT — Your Journey To Digital Excellence" class="brand-logo" width="178" height="50">
             </a>
             <p>Your trusted partner for premium branding, web design, software and growth marketing that builds lasting digital success.</p>
             <div class="footer-social">
@@ -23,27 +23,27 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="footer-col">
             <h4>Quick Links</h4>
             <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About Us</a></li>
-              <li><a href="services.html">Services</a></li>
-              <li><a href="portfolio.html">Portfolio</a></li>
-              <li><a href="blog.html">Blog</a></li>
-              <li><a href="careers.html">Careers</a></li>
-              <li><a href="contact.html">Contact</a></li>
+              <li><a href="/index.html">Home</a></li>
+              <li><a href="/about.html">About Us</a></li>
+              <li><a href="/services.html">Services</a></li>
+              <li><a href="/portfolio.html">Portfolio</a></li>
+              <li><a href="/blog.html">Blog</a></li>
+              <li><a href="/careers.html">Careers</a></li>
+              <li><a href="/contact.html">Contact</a></li>
             </ul>
           </div>
 
           <div class="footer-col">
             <h4>Services</h4>
             <ul>
-              <li><a href="graphic-design-agency-bangladesh.html">Graphic Design</a></li>
-              <li><a href="digital-marketing-agency-bangladesh.html">Digital Marketing</a></li>
-              <li><a href="web-design-bangladesh.html">Website Design &amp; Development</a></li>
-              <li><a href="software-development-company-bangladesh.html">Software Solutions</a></li>
-              <li><a href="motion-graphics-bangladesh.html">Motion Graphics</a></li>
-              <li><a href="video-editing-services-bangladesh.html">Video Editing</a></li>
-              <li><a href="content-writing-services-bangladesh.html">Content Writing</a></li>
-              <li><a href="email-sms-marketing-bangladesh.html">Email &amp; SMS Marketing</a></li>
+              <li><a href="/graphic-design-agency-bangladesh.html">Graphic Design</a></li>
+              <li><a href="/digital-marketing-agency-bangladesh.html">Digital Marketing</a></li>
+              <li><a href="/web-design-bangladesh.html">Website Design &amp; Development</a></li>
+              <li><a href="/software-development-company-bangladesh.html">Software Solutions</a></li>
+              <li><a href="/motion-graphics-bangladesh.html">Motion Graphics</a></li>
+              <li><a href="/video-editing-services-bangladesh.html">Video Editing</a></li>
+              <li><a href="/content-writing-services-bangladesh.html">Content Writing</a></li>
+              <li><a href="/email-sms-marketing-bangladesh.html">Email &amp; SMS Marketing</a></li>
             </ul>
           </div>
 

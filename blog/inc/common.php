@@ -258,7 +258,7 @@ function blog_foot(): string {
 <footer class="site-footer" id="footer-placeholder"></footer>
 
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/footer.js"></script>
+<script src="/assets/js/footer.js?v=20261224"></script>
 </body>
 </html>
 HTML;
