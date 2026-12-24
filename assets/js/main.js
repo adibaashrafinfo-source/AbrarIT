@@ -140,12 +140,21 @@ document.addEventListener('DOMContentLoaded', () => {
     const filterBtns = document.querySelectorAll('.filter-btn');
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         const filter = btn.getAttribute('data-filter');
         document.querySelectorAll('[data-category]').forEach(card => {
           const show = filter === 'all' || card.getAttribute('data-category') === filter;
           card.style.display = show ? '' : 'none';
+        });
+        // Hide category sections (portfolio.html) that don't match the filter
+        document.querySelectorAll('[data-section]').forEach(section => {
+          const show = filter === 'all' || section.getAttribute('data-section') === filter;
+          section.style.display = show ? '' : 'none';
         });
       });
     });

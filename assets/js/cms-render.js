@@ -65,39 +65,33 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
-  /* ---- Portfolio ---- */
-  const portfolioGrid = document.getElementById('cms-portfolio-grid');
+  /* ---- Portfolio ----
+     The curated projects are static (each has its own detail page). Projects
+     published in the admin panel that aren't already on the page are added
+     to the "More projects" section. */
+  const portfolioGrid = document.getElementById('pf-cms-grid');
   if (portfolioGrid) {
-    const items = await fetchJson('portfolio');
-    if (items && items.length) {
-      portfolioGrid.innerHTML = items.map((p) => {
-        const safeUrl = isSafeHttpUrl(p.project_url) ? p.project_url : '';
-        const hasUrl = !!safeUrl;
-        const tag = hasUrl ? 'a' : 'div';
-        const linkAttrs = hasUrl ? `href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer"` : '';
-        const liveBadge = hasUrl
-          ? '<span class="live-badge">Live Preview <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M7 17L17 7M8 7h9v9"/></svg></span>'
-          : '';
-        return `
-        <${tag} ${linkAttrs} class="portfolio-card reveal" data-category="${slugify(p.category)}">
-          <div class="portfolio-thumb" style="background:linear-gradient(135deg,${p.cover_gradient_start},${p.cover_gradient_end})">
-            <span class="tag">${escapeHtml(p.category)}</span>
-            <span class="mark">${escapeHtml(p.thumb_label)}</span>
-            ${liveBadge}
-          </div>
-          <div class="portfolio-body"><h3>${escapeHtml(p.title)}</h3><p>${escapeHtml(p.description)}</p></div>
-        </${tag}>`;
-      }).join('');
-      window.observeReveals(portfolioGrid);
+    const hostOf = (value) => {
+      try { return new URL(value).hostname.replace(/^www\./, ''); } catch (err) { return ''; }
+    };
+    const known = new Set((portfolioGrid.dataset.skip || '').split(' '));
+    document.querySelectorAll('[data-live]').forEach((el) => known.add(el.dataset.live));
 
-      const filterBar = document.getElementById('cms-filter-bar');
-      if (filterBar) {
-        const categories = [...new Set(items.map((p) => p.category))];
-        filterBar.innerHTML = ['<button class="filter-btn active" data-filter="all">All Work</button>']
-          .concat(categories.map((c) => `<button class="filter-btn" data-filter="${slugify(c)}">${escapeHtml(c)}</button>`))
-          .join('');
-        if (window.bindPortfolioFilters) window.bindPortfolioFilters();
-      }
+    const items = (await fetchJson('portfolio') || [])
+      .filter((p) => isSafeHttpUrl(p.project_url) && !known.has(hostOf(p.project_url)));
+    if (items.length) {
+      portfolioGrid.innerHTML = items.map((p) => `
+        <article class="pf-card">
+          <div class="pf-body">
+            <p class="pf-type">${escapeHtml(p.category)}</p>
+            <h3>${escapeHtml(p.title)}</h3>
+            <p class="pf-short">${escapeHtml(p.description)}</p>
+            <div class="pf-actions">
+              <a href="${encodeURI(p.project_url).replace(/"/g, '%22')}" class="pf-live" target="_blank" rel="noopener noreferrer">Live Preview</a>
+            </div>
+          </div>
+        </article>`).join('');
+      portfolioGrid.closest('.pf-section').hidden = false;
     }
   }
 

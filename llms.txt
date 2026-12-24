@@ -19,7 +19,7 @@ Service area: Dhaka and all of Bangladesh. Work is handled online over calls, Wh
 ## Work and company
 
 - [Website case studies](https://abrarit.com/portfolio-case-studies.html)
-- [Portfolio](https://abrarit.com/portfolio.html)
+- [Portfolio](https://abrarit.com/portfolio.html): 29 live projects, each with a detail page covering features and technology
 - [About Abrar IT](https://abrarit.com/about.html)
 - [All services and prices](https://abrarit.com/services.html)
 
