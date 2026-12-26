@@ -39,7 +39,9 @@ document.addEventListener('DOMContentLoaded', () => {
             <ul>
               <li><a href="/graphic-design-agency-bangladesh.html">Graphic Design</a></li>
               <li><a href="/digital-marketing-agency-bangladesh.html">Digital Marketing</a></li>
+              <li><a href="/seo-services-bangladesh.html">SEO Services</a></li>
               <li><a href="/web-design-bangladesh.html">Website Design &amp; Development</a></li>
+              <li><a href="/ecommerce-website-development-bangladesh.html">E-commerce Websites</a></li>
               <li><a href="/software-development-company-bangladesh.html">Software Solutions</a></li>
               <li><a href="/motion-graphics-bangladesh.html">Motion Graphics</a></li>
               <li><a href="/video-editing-services-bangladesh.html">Video Editing</a></li>
