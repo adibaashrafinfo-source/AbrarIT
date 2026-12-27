@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <li><a href="/about.html">About Us</a></li>
               <li><a href="/services.html">Services</a></li>
               <li><a href="/it-agency-dhaka.html">IT Agency in Dhaka</a></li>
+              <li><a href="/web-design-company-dhaka.html">Web Design Company in Dhaka</a></li>
               <li><a href="/portfolio.html">Portfolio</a></li>
               <li><a href="/blog.html">Blog</a></li>
               <li><a href="/careers.html">Careers</a></li>

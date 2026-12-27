@@ -191,3 +191,11 @@ Applied to the current `main` baseline after reviewing the original draft change
 - No client outcomes, reviews, search volumes, new prices or ranking guarantees were invented.
 
 Validation boundary: source-level link and metadata checks are required before merge; after deployment, re-run mobile and desktop PageSpeed and monitor Search Console after Google recrawls the affected URLs. Search Console samples are low-volume and directional only.
+
+
+## Weekly run — 2026-12-27
+
+- Search Console and Business Profile checks were not possible this run (no browser access in the scheduled cloud session).
+- Added `web-design-company-dhaka.html` (Dhaka web design page; only facts already on the site: ৳20,000 / ৳30,000 packages, 5-7 day timeline, existing portfolio clients).
+- Internal links added from `web-design-bangladesh.html`, `it-agency-dhaka.html` and the shared footer; sitemap and lastmod updated.
+- Request indexing (owner/browser step): `/web-design-company-dhaka.html`, `/web-design-bangladesh.html`, `/it-agency-dhaka.html`.
