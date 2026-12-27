@@ -33,7 +33,7 @@ Date: 2026-11-27
    - `favicon-16.png`, `favicon-32.png` — browser tab icon
    - `apple-touch-icon.png` (180×180) — iOS home-screen icon
    - `icon-192.png`, `icon-512.png` — Android / PWA manifest icons
-   - `og-image.png` (1200×630) — the social share preview card
+   - `og-banner.jpg` (1200×630) — the social share preview card
 
 **6. `assets/site.webmanifest`** — makes the site installable as a lightweight app on mobile home screens, using the new icons.
 

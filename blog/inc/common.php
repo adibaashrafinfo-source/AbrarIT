@@ -210,7 +210,7 @@ function blog_head(string $title, string $description, string $canonical, string
     $t = h($title);
     $d = h($description);
     $c = h($canonical);
-    $i = h($image !== '' ? $image : BLOG_SITE . '/assets/img/og-image.png');
+    $i = h($image !== '' ? $image : BLOG_SITE . '/assets/img/og-banner.jpg');
     $robots = $index ? '' : "\n<meta name=\"robots\" content=\"noindex, follow\">";
     $ld = $jsonLd !== '' ? "\n<script type=\"application/ld+json\">\n" . $jsonLd . "\n</script>" : '';
     return <<<HTML
@@ -225,9 +225,11 @@ function blog_head(string $title, string $description, string $canonical, string
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="canonical" href="{$c}">
-<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/assets/img/favicon-16.png" sizes="16x16" type="image/png">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon-48.png?v=2" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/img/favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/favicon-16.png?v=2" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/assets/site.webmanifest">
 <meta name="theme-color" content="#1A1715">
 <link rel="stylesheet" href="/assets/css/style.css?v=20261227b">
