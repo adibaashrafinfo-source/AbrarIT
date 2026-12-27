@@ -230,7 +230,7 @@ function blog_head(string $title, string $description, string $canonical, string
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/assets/site.webmanifest">
 <meta name="theme-color" content="#1A1715">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261128b">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261227b">
 <link rel="stylesheet" href="/assets/css/dark.css?v=20261224">
 <script src="/assets/js/theme.js?v=20261224"></script>
 <meta property="og:type" content="{$ogType}">
@@ -258,7 +258,7 @@ function blog_foot(): string {
 <footer class="site-footer" id="footer-placeholder"></footer>
 
 <script src="/assets/js/main.js"></script>
-<script src="/assets/js/footer.js?v=20261224"></script>
+<script src="/assets/js/footer.js?v=20261227b"></script>
 </body>
 </html>
 HTML;
