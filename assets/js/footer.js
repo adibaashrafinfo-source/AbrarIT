@@ -12,16 +12,10 @@ document.addEventListener('DOMContentLoaded', () => {
               <img src="/assets/img/logo.png" alt="Abrar IT — Your Journey To Digital Excellence" class="brand-logo" width="178" height="50">
             </a>
             <p>Your trusted partner for premium branding, web design, software and growth marketing that builds lasting digital success.</p>
-            <div class="footer-social">
-              <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-              <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-              <a href="#" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4V8h4v1.5A4.5 4.5 0 0116 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-              <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
-            </div>
           </div>
 
           <div class="footer-col">
-            <h4>Quick Links</h4>
+            <h2>Quick Links</h2>
             <ul>
               <li><a href="/index.html">Home</a></li>
               <li><a href="/about.html">About Us</a></li>
@@ -36,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="footer-col">
-            <h4>Services</h4>
+            <h2>Services</h2>
             <ul>
               <li><a href="/graphic-design-agency-bangladesh.html">Graphic Design</a></li>
               <li><a href="/logo-design-bangladesh.html">Logo Design</a></li>
@@ -53,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="footer-col">
-            <h4>Get in Touch</h4>
+            <h2>Get in Touch</h2>
             <ul class="footer-contact">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Dhaka, Bangladesh</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8.1 9.7a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.9 2.2z"/></svg><span>+880 1719-686459</span></li>
@@ -71,11 +65,6 @@ document.addEventListener('DOMContentLoaded', () => {
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <span>&copy; <span id="footer-year"></span> Abrar IT. All rights reserved.</span>
-        <div class="legal-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
-          <a href="#">FAQ</a>
-        </div>
       </div>
     </div>
   `;

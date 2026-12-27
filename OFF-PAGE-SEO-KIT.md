@@ -59,6 +59,8 @@ Go to [business.google.com](https://business.google.com), click
 **Categories (additional):** Website Designer, Graphic Designer, Software Company
 
 **Business description** (750 character limit — this is 650):
+
+> **Do not use yet.** The founding year, project/client counts and team size below are unconfirmed. Wait until Ashraf confirms them.
 > Abrar IT is a premium digital agency based in Dhaka, Bangladesh, helping ambitious businesses grow through world-class branding, website design, software development and digital marketing. Since 2019, we've delivered 300+ projects for 500+ clients across e-commerce, real estate, hospitality, recruitment and education. Our services include graphic design & branding, website design, custom software development, digital marketing (Facebook, Instagram, Google Ads, SEO), motion graphics, video editing, content writing, and email & SMS marketing. We combine premium design quality with transparent, affordable pricing and dedicated support. Get a free consultation today.
 
 **Services to add** (GBP lets you list these individually):
@@ -86,9 +88,15 @@ whichever fits.
 > Abrar IT is a Dhaka-based digital agency offering branding, website design, software development and digital marketing.
 
 **Short (2-3 sentences, for most directories):**
+
+> **Do not use yet.** The founding year and project/client counts below are unconfirmed. Wait until Ashraf confirms them.
+
 > Abrar IT is a premium digital agency based in Dhaka, Bangladesh, helping businesses grow through branding, website design, software development and digital marketing. Since 2019, we've delivered 300+ projects for 500+ clients across Bangladesh and internationally.
 
 **Long (for directories with a full profile, like Clutch/GoodFirms):**
+
+> **Do not use yet.** The founding year and project/client counts below are unconfirmed. Wait until Ashraf confirms them.
+
 > Abrar IT is a premium digital agency based in Dhaka, Bangladesh, founded in 2019 by Md. Ashraful Islam (Arif). We help ambitious businesses — from e-commerce stores and real estate developers to recruitment platforms and educational institutions — grow through a complete suite of digital services: graphic design & branding, website design & development, custom software development, digital marketing (Meta Ads, Google Ads, SEO), motion graphics, video editing, content writing, and email & SMS marketing. With a small, focused team of 2-5 designers, developers and strategists, we've delivered 300+ projects for 500+ clients, combining premium design quality with transparent pricing and dedicated support.
 
 **NAP (Name, Address, Phone) — keep this identical everywhere** for local SEO consistency:

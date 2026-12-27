@@ -29,6 +29,9 @@ Date: 2026-11-27
 | `blog.html` + posts | *(each post targets its own long-tail keyword — see below)* | — | Informational — top of funnel |
 | `careers.html` | digital agency jobs in Bangladesh | IT jobs Dhaka, work at Abrar IT | Recruitment |
 | `contact.html` | contact digital agency Dhaka | Abrar IT phone number, Abrar IT email | Navigational — ready to reach out |
+| `seo-services-bangladesh.html` | SEO services in Bangladesh | SEO agency Dhaka | Commercial |
+| `ecommerce-website-development-bangladesh.html` | e-commerce website development Bangladesh | online store development Dhaka | Commercial |
+| `it-agency-dhaka.html` | IT agency in Dhaka | IT company Dhaka, digital agency Dhaka | Local commercial |
 
 ## Website development primary SEO focus — 2026-12-12
 
