@@ -199,3 +199,11 @@ Validation boundary: source-level link and metadata checks are required before m
 - Added `web-design-company-dhaka.html` (Dhaka web design page; only facts already on the site: ৳20,000 / ৳30,000 packages, 5-7 day timeline, existing portfolio clients).
 - Internal links added from `web-design-bangladesh.html`, `it-agency-dhaka.html` and the shared footer; sitemap and lastmod updated.
 - Request indexing (owner/browser step): `/web-design-company-dhaka.html`, `/web-design-bangladesh.html`, `/it-agency-dhaka.html`.
+
+
+## Weekly run — 2026-12-28
+
+- Search Console and Business Profile checks were not possible again (no browser access in the scheduled cloud session). No new metrics recorded.
+- Added `facebook-ads-agency-dhaka.html` (Facebook & Instagram ads, Dhaka). Only facts already on the site: packages from ৳2,000/month, 1-2 week initial data, in-house creative, cost-per-lead and ROAS reporting. No new prices or ranking promises.
+- Internal links added from `digital-marketing-agency-bangladesh.html` and `it-agency-dhaka.html`; sitemap and lastmod updated. All JSON-LD blocks parse, sections/divs balance, no broken internal links. Live and in sitemap confirmed.
+- Request indexing (owner/browser step): `/facebook-ads-agency-dhaka.html`, `/digital-marketing-agency-bangladesh.html`, `/it-agency-dhaka.html`, plus last week's `/web-design-company-dhaka.html`, `/web-design-bangladesh.html`.
