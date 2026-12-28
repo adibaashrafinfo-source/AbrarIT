@@ -12,6 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
               <img src="/assets/img/logo.png" alt="Abrar IT — Your Journey To Digital Excellence" class="brand-logo" width="178" height="50">
             </a>
             <p>Your trusted partner for premium branding, web design, software and growth marketing that builds lasting digital success.</p>
+            <div class="footer-social">
+              <a href="https://www.youtube.com/@abraritagency" target="_blank" rel="noopener" aria-label="Abrar IT on YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+            </div>
           </div>
 
           <div class="footer-col">
