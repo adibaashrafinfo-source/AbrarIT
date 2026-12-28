@@ -207,3 +207,8 @@ Validation boundary: source-level link and metadata checks are required before m
 - Added `facebook-ads-agency-dhaka.html` (Facebook & Instagram ads, Dhaka). Only facts already on the site: packages from ৳2,000/month, 1-2 week initial data, in-house creative, cost-per-lead and ROAS reporting. No new prices or ranking promises.
 - Internal links added from `digital-marketing-agency-bangladesh.html` and `it-agency-dhaka.html`; sitemap and lastmod updated. All JSON-LD blocks parse, sections/divs balance, no broken internal links. Live and in sitemap confirmed.
 - Request indexing (owner/browser step): `/facebook-ads-agency-dhaka.html`, `/digital-marketing-agency-bangladesh.html`, `/it-agency-dhaka.html`, plus last week's `/web-design-company-dhaka.html`, `/web-design-bangladesh.html`.
+
+
+## Owner session — 2026-12-28
+
+- `web-design-company-dhaka.html` is permanently redirected to `web-design-bangladesh.html` by `.htaccess` (merge decided 2026-12-19). The 2026-12-27 weekly run re-created it, so it was unreachable. Removed the file, its footer/sitemap entries and links; `web-design-bangladesh.html` keeps the "Web Design Company in Dhaka" title. **Do not create a separate Dhaka web design page again.**
