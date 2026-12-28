@@ -212,3 +212,4 @@ Validation boundary: source-level link and metadata checks are required before m
 ## Owner session — 2026-12-28
 
 - `web-design-company-dhaka.html` is permanently redirected to `web-design-bangladesh.html` by `.htaccess` (merge decided 2026-12-19). The 2026-12-27 weekly run re-created it, so it was unreachable. Removed the file, its footer/sitemap entries and links; `web-design-bangladesh.html` keeps the "Web Design Company in Dhaka" title. **Do not create a separate Dhaka web design page again.**
+- Master plan (keyword map per service + weekly work list) is section 9 of the SEO plan Doc. Bangla service pages so far: website-design-dhaka-bangla, motion-graphics-bangla, video-editing-bangla. Next on the list: Bangla graphic design and e-commerce pages; blog "মোশন গ্রাফিক্স ভিডিও বানাতে কত টাকা লাগে".
