@@ -214,3 +214,11 @@ Validation boundary: source-level link and metadata checks are required before m
 - `web-design-company-dhaka.html` is permanently redirected to `web-design-bangladesh.html` by `.htaccess` (merge decided 2026-12-19). The 2026-12-27 weekly run re-created it, so it was unreachable. Removed the file, its footer/sitemap entries and links; `web-design-bangladesh.html` keeps the "Web Design Company in Dhaka" title. **Do not create a separate Dhaka web design page again.**
 - Master plan (keyword map per service + weekly work list) is section 9 of the SEO plan Doc. Bangla service pages so far: website-design-dhaka-bangla, motion-graphics-bangla, video-editing-bangla. Next on the list: Bangla graphic design and e-commerce pages; blog "মোশন গ্রাফিক্স ভিডিও বানাতে কত টাকা লাগে".
 - 2026-12-28: Google results showed the old Nov 27 gradient "A" icon (not the real logo). Favicon set rebuilt from the real orange swoosh A (logo.png), tighter crop, 16/32/48/96/144/192/512 + favicon.ico, ?v=3 on every page, manifest and Organization logo. Keep the swoosh A as the only favicon.
+
+
+## Daily run — 2026-12-29
+
+- Search Console, Business Profile and the Doc checkbox step were not possible (no browser in the scheduled cloud session; Doc read only). No new metrics recorded.
+- This week's Claude list (Bangla motion graphics + video editing pages) was already done. Strengthened internal linking: the Bangla pages `/website-design-dhaka-bangla.html`, `/motion-graphics-bangla.html`, `/video-editing-bangla.html` had almost no inbound links, so the shared footer Services list on 37 pages now links to each (Bangla anchor text, next to its English sibling).
+- All JSON-LD parses, ul/li/div/section balanced, link targets exist. Next on list (Jan 4-10): Bangla graphic design + e-commerce pages; blog on motion graphics cost.
+- Request indexing (owner/browser step): `/video-editing-bangla.html`, `/motion-graphics-bangla.html`, `/website-design-dhaka-bangla.html`, `/` (footer changed).
