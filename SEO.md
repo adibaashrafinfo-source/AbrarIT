@@ -231,3 +231,4 @@ Validation boundary: source-level link and metadata checks are required before m
 - All JSON-LD parses, tags balanced, link targets exist.
 - Request indexing (owner/browser step): `/blog-motion-graphics-video-koto-taka.html`, `/motion-graphics-bangla.html`, `/motion-graphics-bangladesh.html`, `/blog.html`.
 - 2026-12-30: Bangla pages graphic-design-bangla.html (৳500 / logo ৳1,000) and ecommerce-website-bangla.html (৳20,000 / ৳30,000), facts only from the English pages; footer links on 40 pages, links from the English pages, logo page, Bangla e-commerce blog and Bangla web design page; sitemap 71 URLs.
+- 2026-12-30: keyword research extended (SEO plan Doc section 10). New Bangla page digital-marketing-bangla.html (digital marketing + Facebook ads, ৳2,000/month from English pages); footer links on 41 pages, linked from both English marketing pages and the Bangla Facebook blog; sitemap 72.
