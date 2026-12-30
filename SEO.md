@@ -222,3 +222,11 @@ Validation boundary: source-level link and metadata checks are required before m
 - This week's Claude list (Bangla motion graphics + video editing pages) was already done. Strengthened internal linking: the Bangla pages `/website-design-dhaka-bangla.html`, `/motion-graphics-bangla.html`, `/video-editing-bangla.html` had almost no inbound links, so the shared footer Services list on 37 pages now links to each (Bangla anchor text, next to its English sibling).
 - All JSON-LD parses, ul/li/div/section balanced, link targets exist. Next on list (Jan 4-10): Bangla graphic design + e-commerce pages; blog on motion graphics cost.
 - Request indexing (owner/browser step): `/video-editing-bangla.html`, `/motion-graphics-bangla.html`, `/website-design-dhaka-bangla.html`, `/` (footer changed).
+
+
+## Daily run — 2026-12-30
+
+- Search Console, Business Profile checks were not possible (no browser in the scheduled cloud session). No new metrics recorded.
+- Week Dec 28 – Jan 3 Claude items were already done, so did the weekly new blog early (also the Jan 4-10 list item): `blog-motion-graphics-video-koto-taka.html` ("মোশন গ্রাফিক্স ভিডিও বানাতে কত টাকা লাগে?"). Only prices already on the site (Basic ৳2,000 from, Premium ৳5,000, Business ৳10,000; 2-4 days delivery). Added BlogPosting + FAQPage + Breadcrumb JSON-LD, blog.html card, sitemap, llms.txt, inbound links from `motion-graphics-bangla.html` and `motion-graphics-bangladesh.html`; the blog links to the logo cost blog, video-editing-bangla and the motion pages.
+- All JSON-LD parses, tags balanced, link targets exist.
+- Request indexing (owner/browser step): `/blog-motion-graphics-video-koto-taka.html`, `/motion-graphics-bangla.html`, `/motion-graphics-bangladesh.html`, `/blog.html`.
