@@ -232,3 +232,10 @@ Validation boundary: source-level link and metadata checks are required before m
 - Request indexing (owner/browser step): `/blog-motion-graphics-video-koto-taka.html`, `/motion-graphics-bangla.html`, `/motion-graphics-bangladesh.html`, `/blog.html`.
 - 2026-12-30: Bangla pages graphic-design-bangla.html (৳500 / logo ৳1,000) and ecommerce-website-bangla.html (৳20,000 / ৳30,000), facts only from the English pages; footer links on 40 pages, links from the English pages, logo page, Bangla e-commerce blog and Bangla web design page; sitemap 71 URLs.
 - 2026-12-30: keyword research extended (SEO plan Doc section 10). New Bangla page digital-marketing-bangla.html (digital marketing + Facebook ads, ৳2,000/month from English pages); footer links on 41 pages, linked from both English marketing pages and the Bangla Facebook blog; sitemap 72.
+
+
+## Daily run — 2026-12-31
+
+- Search Console, Business Profile checks and the Doc checkbox step were not possible (no browser in the scheduled cloud session; Doc read only). No new metrics recorded.
+- Weeks Dec 28 – Jan 10 Claude items were already done, so did the Jan 11-17 blog early: `blog-video-editing-koto-taka.html` ("ভিডিও এডিটিং করাতে কত টাকা লাগে?"). Only facts already on the site (from ৳1,000 per video, 2-3 days for small videos, colour/sound/captions included, monthly packages). BlogPosting + FAQPage + Breadcrumb JSON-LD, blog.html card, sitemap (75 URLs), llms.txt, inbound links from `video-editing-bangla.html` and `video-editing-services-bangladesh.html`; it links to the motion graphics cost blog and motion-graphics-bangla.
+- Request indexing (owner/browser step): `/blog-video-editing-koto-taka.html`, `/video-editing-bangla.html`, `/video-editing-services-bangladesh.html`, `/blog.html`, plus the 2026-12-30 pages not yet requested: `/graphic-design-bangla.html`, `/ecommerce-website-bangla.html`, `/digital-marketing-bangla.html`.
