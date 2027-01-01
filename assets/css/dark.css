@@ -87,7 +87,6 @@ html[data-theme="dark"]{
 [data-theme="dark"] .map-box iframe{ filter:invert(.9) hue-rotate(180deg) grayscale(.25); }
 
 /* Portfolio */
-[data-theme="dark"] .pf-live:hover{ color:#161414; }
 [data-theme="dark"] .pd-browser,
 [data-theme="dark"] .pd-bar{ background:var(--color-surface); }
 [data-theme="dark"] .pd-phone{ border-color:#000; background:#000; box-shadow:0 0 0 1px var(--color-border-strong); }

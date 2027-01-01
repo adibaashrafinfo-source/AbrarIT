@@ -333,11 +333,6 @@ html:not([data-theme="dark"]) .hero h1 em{ background-image:linear-gradient(120d
   .orbit-chip{ width:44px; height:44px; margin:-22px 0 0 -22px; }
 }
 
-.marquee-wrap{ border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border); background:var(--color-surface); padding:26px 0; overflow:hidden; }
-.marquee{ display:flex; gap:64px; width:max-content; animation: marquee 28s linear infinite; }
-.marquee span{ font-family:var(--font-display); font-size:1.3rem; color:var(--color-ink-faint); white-space:nowrap; display:flex; align-items:center; gap:14px; }
-.marquee span::after{ content:'✦'; color:var(--color-gold); font-size:.9rem; }
-@keyframes marquee{ from{ transform:translateX(0) } to{ transform:translateX(-50%) } }
 
 /* ---------- Page header (inner pages) ---------- */
 .page-hero{

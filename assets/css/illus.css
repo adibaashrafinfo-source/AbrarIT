@@ -1,0 +1,89 @@
+/* Animated SVG illustrations: homepage hero, About page, services strip.
+   Shapes rest in their finished state; .il-play (illus.js) starts the motion. */
+:root{ --il-blob:#FDE3D3; --il-dot:#F3B798; --il-paper:#fff; --il-paper2:#F7F0E9; --il-line:#EADFD5; --il-wire:#CDBFB3; --il-mute:#CFC4BA; --il-soft:#6B6561; --il-ink:#1A1715; --il-shadow:rgba(90,45,20,.13); --il-codeline:transparent;
+  --il-sky:#FDE3D3; --il-sun:#FFB14A; --il-cloud:#fff; --il-hill:#F7C7A9; --il-ground:#E9A884; }
+[data-theme="dark"]{ --il-blob:#35211A; --il-dot:#7A4630; --il-paper:#2C2623; --il-paper2:#3A322D; --il-line:#51463F; --il-wire:#6E6058; --il-mute:#75685F; --il-soft:#CFC5BC; --il-ink:#F7F2EC; --il-shadow:rgba(0,0,0,.35); --il-codeline:#51463F;
+  --il-sky:#2A1F2B; --il-sun:#FFE2A8; --il-cloud:#46384A; --il-hill:#3B2A38; --il-ground:#1E1620; }
+.il-svg{ display:block; width:100%; height:auto; overflow:visible; }
+.il-hero{ width:100%; max-width:680px; margin:0 auto; }
+@media (min-width:1081px){ .il-hero{ width:112%; max-width:none; } }
+.story-visual .frame.il{ background:none; display:block; }
+.il-code{ font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+.il-ui{ font:500 11.5px var(--font-body); } .il-b{ font-weight:700; } .il-toast{ font:700 14.5px var(--font-body); }
+.il-aa{ font:600 27px var(--font-display); } .il-sign{ font:700 15px var(--font-body); } .il-name{ font:600 31px var(--font-display); }
+.il-c,.il-r{ transform-box:fill-box; transform-origin:50% 50%; } .il-r{ transform-origin:100% 50%; transform:scaleX(0); }
+.il-paused *{ animation-play-state:paused !important; }
+.il-play .h-nav{animation:h-nav 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-h1{animation:h-h1 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-h2{animation:h-h2 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-sub{animation:h-sub 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-img{animation:h-img 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-btn{animation:h-btn 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-c0{animation:h-c0 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-c1{animation:h-c1 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-c2{animation:h-c2 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-phone{animation:h-phone 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-toast{animation:h-toast 16s cubic-bezier(.2,.9,.3,1) infinite}
+.il-play .h-t0{animation:h-t0 16s linear infinite}
+.il-play .h-t1{animation:h-t1 16s linear infinite}
+.il-play .h-t2{animation:h-t2 16s linear infinite}
+.il-play .h-t3{animation:h-t3 16s linear infinite}
+.il-play .h-t4{animation:h-t4 16s linear infinite}
+.il-play .h-cur{animation:h-cur 16s cubic-bezier(.5,.05,.2,1) infinite}
+.il-play .h-pub{animation:h-pub 16s linear infinite}
+.il-play .h-check{animation:h-check 16s ease-out infinite}
+.il-play .h-pscroll{animation:h-pscroll 16s cubic-bezier(.5,0,.2,1) infinite}
+.il-play .h-b1{animation:il-bob 6s ease-in-out infinite}.il-play .h-b2{animation:il-bob 7.5s ease-in-out -2s infinite}.il-play .h-b3{animation:il-bob 6.8s ease-in-out -4s infinite}
+@keyframes h-nav{0%,6.6%{opacity:0;transform:translateY(-14px)}9.8%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-h1{0%,13.9%{opacity:0;transform:translateX(-26px)}17.1%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-h2{0%,15.6%{opacity:0;transform:translateX(-26px)}18.8%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-sub{0%,17.6%{opacity:0;transform:translateY(10px)}20.8%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-img{0%,24.6%{opacity:0;transform:translate(150px,-70px) rotate(7deg)}31.6%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-btn{0%,37.7%{opacity:0;transform:translate(-46px,40px)}42.7%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-c0{0%,43.5%{opacity:0;transform:translateY(26px) scale(.94)}46.7%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-c1{0%,45.3%{opacity:0;transform:translateY(26px) scale(.94)}48.5%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-c2{0%,47.1%{opacity:0;transform:translateY(26px) scale(.94)}50.300000000000004%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-phone{0%,52.5%{opacity:0;transform:translateY(70px)}57.5%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-toast{0%,67.2%{opacity:0;transform:translateY(16px) scale(.9)}70.2%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes h-t0{0%,1.6%{transform:scaleX(1);animation-timing-function:steps(8)}5.699999999999999%,96%{transform:scaleX(0)}97%,100%{transform:scaleX(1)}}
+@keyframes h-t1{0%,8.2%{transform:scaleX(1);animation-timing-function:steps(20)}14.799999999999999%,96%{transform:scaleX(0)}97%,100%{transform:scaleX(1)}}
+@keyframes h-t2{0%,19.7%{transform:scaleX(1);animation-timing-function:steps(22)}24.6%,96%{transform:scaleX(0)}97%,100%{transform:scaleX(1)}}
+@keyframes h-t3{0%,32.0%{transform:scaleX(1);animation-timing-function:steps(26)}37.7%,96%{transform:scaleX(0)}97%,100%{transform:scaleX(1)}}
+@keyframes h-t4{0%,47.6%{transform:scaleX(1);animation-timing-function:steps(9)}50.9%,96%{transform:scaleX(0)}97%,100%{transform:scaleX(1)}}
+@keyframes h-cur{0.0%{transform:translate(520px,470px) scale(1)}18.0%{transform:translate(520px,470px) scale(1)}23.8%{transform:translate(478px,100px) scale(1)}30.3%{transform:translate(328px,170px) scale(1)}33.6%{transform:translate(328px,170px) scale(1)}36.9%{transform:translate(86px,326px) scale(1)}41.8%{transform:translate(132px,286px) scale(1)}45.9%{transform:translate(132px,286px) scale(1)}51.7%{transform:translate(540px,470px) scale(1)}57.4%{transform:translate(535px,400px) scale(1)}63.1%{transform:translate(506px,92px) scale(1)}64.8%{transform:translate(506px,92px) scale(0.84)}65.8%{transform:translate(506px,92px) scale(1)}90%{transform:translate(506px,92px) scale(1)}97%{transform:translate(520px,470px) scale(1)}100%{transform:translate(520px,470px) scale(1)}}
+@keyframes h-pub{0%,65%{fill:var(--il-mute)}66%,95%{fill:#1E7B6B}97%,100%{fill:var(--il-mute)}}
+@keyframes h-check{0%,69%{stroke-dashoffset:22}72%,100%{stroke-dashoffset:0}}
+@keyframes h-pscroll{0%,74%{transform:none}81%,91%{transform:translateY(-62px)}97%,100%{transform:none}}
+@keyframes il-bob{0%,100%{transform:none}50%{transform:translateY(-9px) rotate(-2deg)}}@keyframes il-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.a-man,.a-flag,.a-horn,.a-rec,.a-glow,.a-blk,.a-bar,.a-plane,.a-drop,.a-cloud{transform-box:fill-box}
+.a-bar{transform-origin:50% 100%}.a-blk,.a-horn{transform-origin:50% 50%}.a-flag{transform-origin:0 50%}.a-man{transform-origin:50% 100%}
+.a-curve{stroke-dasharray:1}.a-plane{transform:translate(64px,74px)}
+.il-play .a-drop{animation:a-drop .9s cubic-bezier(.3,1.25,.5,1) backwards}.il-play .a-f1{animation-delay:.5s}.il-play .a-f2{animation-delay:1.15s}.il-play .a-f3{animation-delay:1.8s}
+.il-play .a-man{animation:a-man 3.6s ease-in-out infinite}.il-play .a-blk{animation:a-blk 6s ease-in-out infinite}.il-play .a-bar{animation:a-bar 5s ease-in-out infinite}
+.il-play .a-curve{animation:a-curve 6s ease-in-out infinite}.il-play .a-head{animation:a-head 6s linear infinite}.il-play .a-rec{animation:il-blink 1.4s linear infinite}
+.il-play .a-horn{animation:a-horn 2.6s ease-in-out infinite}.il-play .a-flag{animation:a-flag 2.4s ease-in-out infinite}.il-play .a-glow{animation:a-glow 5s ease-in-out infinite}
+.il-play .a-cloud{animation:a-cloud 16s ease-in-out infinite alternate}.il-play .a-cloud2{animation-direction:alternate-reverse}.il-play .a-plane{animation:a-plane 13s linear 2.6s infinite backwards}
+@keyframes a-drop{from{opacity:0;transform:translateY(-90px)}}
+@keyframes a-man{50%{transform:scaleY(.975)}}
+@keyframes a-blk{0%,4%{opacity:0;transform:scale(.6)}12%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes a-bar{0%,8%{transform:scaleY(.25)}35%,80%{transform:none}100%{transform:scaleY(.25)}}
+@keyframes a-curve{0%,6%{stroke-dashoffset:1}50%,90%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes a-head{to{transform:translateX(90px)}}
+@keyframes a-horn{50%{transform:rotate(-7deg)}}
+@keyframes a-flag{50%{transform:skewY(7deg)}}
+@keyframes a-glow{50%{opacity:.62}}
+@keyframes a-cloud{to{transform:translateX(26px)}}
+@keyframes a-plane{0%{transform:translate(-70px,120px)}30%{transform:translate(120px,52px) rotate(-4deg)}62%{transform:translate(400px,26px) rotate(3deg)}80%,100%{transform:translate(640px,-50px)}}
+
+/* Services strip under the hero */
+.marquee-wrap{ border-block:1px solid var(--color-border); background:var(--color-surface); padding:20px 0; overflow:hidden; }
+.marquee{ display:flex; gap:0; width:max-content; animation:marquee 42s linear infinite; }
+.marquee:hover,.marquee:focus-within{ animation-play-state:paused; }
+.marquee ul{ display:flex; }
+.marquee a{ display:flex; align-items:center; gap:16px; padding:4px 30px; font-family:var(--font-display); font-weight:600; font-size:1.3rem; color:var(--color-ink); white-space:nowrap; transition:color .25s; }
+.marquee a:hover{ color:var(--color-orange-dark); }
+.marquee svg{ width:58px; height:58px; flex:none; padding:9px; border-radius:17px; background:var(--color-primary-100); overflow:visible; transition:transform .35s var(--ease); }
+.marquee a:hover svg{ transform:rotate(-6deg) scale(1.08); }
+@keyframes marquee{ to{ transform:translateX(-50%); } }
+@media (max-width:640px){ .marquee a{ font-size:1.1rem; gap:12px; padding:4px 18px; } .marquee svg{ width:50px; height:50px; border-radius:15px; } }
+@media (prefers-reduced-motion:reduce){ .marquee{ animation:none; width:auto; overflow-x:auto; } .marquee ul + ul{ display:none; } }
