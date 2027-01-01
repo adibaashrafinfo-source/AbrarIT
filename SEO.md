@@ -240,3 +240,12 @@ Validation boundary: source-level link and metadata checks are required before m
 - Weeks Dec 28 – Jan 10 Claude items were already done, so did the Jan 11-17 blog early: `blog-video-editing-koto-taka.html` ("ভিডিও এডিটিং করাতে কত টাকা লাগে?"). Only facts already on the site (from ৳1,000 per video, 2-3 days for small videos, colour/sound/captions included, monthly packages). BlogPosting + FAQPage + Breadcrumb JSON-LD, blog.html card, sitemap (73 URLs), llms.txt, inbound links from `video-editing-bangla.html` and `video-editing-services-bangladesh.html`; it links to the motion graphics cost blog and motion-graphics-bangla.
 - Request indexing (owner/browser step): `/blog-video-editing-koto-taka.html`, `/video-editing-bangla.html`, `/video-editing-services-bangladesh.html`, `/blog.html`, plus the 2026-12-30 pages not yet requested: `/graphic-design-bangla.html`, `/ecommerce-website-bangla.html`, `/digital-marketing-bangla.html`.
 - Push to main succeeded; live fetch could not be confirmed this run (site blocked for the cloud session network and web fetch permission not granted). Check the page after deploy.
+
+
+## Daily run — 2027-01-01
+
+- Search Console, Business Profile checks were not possible (no browser in the scheduled cloud session; Doc read only, checkbox not ticked). No new metrics recorded.
+- Weeks up to Jan 10 were already done, so did another Jan 11-17 item early: blog `blog-facebook-post-design-keno-dorkar.html` ("ফেসবুক পোস্ট ডিজাইন কেন দরকার?"). Only facts already on the site (graphic design from ৳500, logo ৳1,000). BlogPosting + FAQPage + Breadcrumb JSON-LD, blog.html card, sitemap (75 URLs), llms.txt, inbound links from `graphic-design-bangla.html` and `graphic-design-agency-bangladesh.html`; links to the logo blog, video-editing blog, portfolio and digital-marketing-bangla.
+- All JSON-LD parses, tags balanced, link targets exist.
+- Request indexing (owner/browser step): `/blog-facebook-post-design-keno-dorkar.html`, `/blog.html`, `/graphic-design-bangla.html`, `/graphic-design-agency-bangladesh.html`.
+- Still open for next runs: Jan 11-17 internal-link + page-speed audit; Jan 18-24 portfolio keyword pages, YouTube/Facebook title text, blog on Facebook page boost cost.
