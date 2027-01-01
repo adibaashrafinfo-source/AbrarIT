@@ -249,3 +249,4 @@ Validation boundary: source-level link and metadata checks are required before m
 - All JSON-LD parses, tags balanced, link targets exist.
 - Request indexing (owner/browser step): `/blog-facebook-post-design-keno-dorkar.html`, `/blog.html`, `/graphic-design-bangla.html`, `/graphic-design-agency-bangladesh.html`.
 - Still open for next runs: Jan 11-17 internal-link + page-speed audit; Jan 18-24 portfolio keyword pages, YouTube/Facebook title text, blog on Facebook page boost cost.
+- 2027-01-01: owner decision: the footer Services list shows only the main English services. The six Bangla (বাংলা) links were removed from every footer. Do not add Bangla pages to the footer again; link them from related service pages and blog articles instead. The Bangla pages stay live and in the sitemap.
