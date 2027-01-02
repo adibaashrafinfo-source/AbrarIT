@@ -250,3 +250,11 @@ Validation boundary: source-level link and metadata checks are required before m
 - Request indexing (owner/browser step): `/blog-facebook-post-design-keno-dorkar.html`, `/blog.html`, `/graphic-design-bangla.html`, `/graphic-design-agency-bangladesh.html`.
 - Still open for next runs: Jan 11-17 internal-link + page-speed audit; Jan 18-24 portfolio keyword pages, YouTube/Facebook title text, blog on Facebook page boost cost.
 - 2027-01-01: owner decision: the footer Services list shows only the main English services. The six Bangla (বাংলা) links were removed from every footer. Do not add Bangla pages to the footer again; link them from related service pages and blog articles instead. The Bangla pages stay live and in the sitemap.
+
+
+## Daily run — 2027-01-02
+
+- Search Console, Business Profile and the Doc checkbox step were not possible (no browser in the scheduled cloud session; Doc read only). No new metrics recorded.
+- Jan 11-17 internal-link / page-speed audit (done early): 76 pages, all JSON-LD parses, no missing alt or image width/height. Found and fixed one corrupted link in `project-woodelle.html` (nav "Dwoodellepment" text and a href to a non-existent `software-dwoodellepment-company-bangladesh.html`; now `software-development-company-bangladesh.html`). Added Woodelle to the project list on `ecommerce-website-development-bangladesh.html` (it had only 2 inbound links).
+- Page speed note: 18 portfolio `-full`/`-full-m` .webp images are 300-550 KB (rising-sun-power-full 551 KB, evelo-full 499 KB, eshop-bd-full 473 KB). They sit on project pages; recompressing them is the next speed win. `blog-post.html` is a noindex CMS template (0 inbound, correct).
+- Request indexing (owner/browser step): `/project-woodelle.html`, `/ecommerce-website-development-bangladesh.html`.
